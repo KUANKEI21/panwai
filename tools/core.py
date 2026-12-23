@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # DeepSeek 備課：core.py <id…|all>；教科書原文在 $BOOKS。三步：寓言→講課→出題，每步各自檢查；再盲做＋審稿＋只換錯句。
-import json,os,random,re,subprocess,sys,time
+import ast,json,os,random,re,subprocess,sys,time
 import xml.etree.ElementTree as E
 from concurrent.futures import ThreadPoolExecutor
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));B=os.environ.get('BOOKS','/tmp/claude-501/books');OUT=R+'/content/core/'
@@ -51,6 +51,20 @@ def blocks(t):
         if m:o.append([m[1],[m[2]] if m[2] else []])
         elif l and o:o[-1][1].append(re.sub(r'^(?:[-•・]\s+|\d+[、．)）]\s*|\d+\.\s+)','',l) if o[-1][0]=='算式' else re.sub(r'^(?:[-•・]|\d+[、．)）]|\d+\.(?!\d))\s*','',l.replace('**','')))
     return o
+def num(x):
+    # 只准數字和 + - * / **；全部用浮點數，次方有上限，避免巨大整數卡死
+    O={ast.Add:lambda a,b:a+b,ast.Sub:lambda a,b:a-b,ast.Mult:lambda a,b:a*b,ast.Div:lambda a,b:a/b}
+    def w(n):
+        if isinstance(n,ast.Constant) and type(n.value) in(int,float):return float(n.value)
+        if isinstance(n,ast.UnaryOp) and isinstance(n.op,(ast.USub,ast.UAdd)):return -w(n.operand) if isinstance(n.op,ast.USub) else w(n.operand)
+        if isinstance(n,ast.BinOp):
+            a,b=w(n.left),w(n.right)
+            if isinstance(n.op,ast.Pow):
+                if abs(b)>400 or (a<0 and b!=int(b)):raise ValueError('次方超出範圍')
+                return a**b
+            if type(n.op) in O:return O[type(n.op)](a,b)
+        raise ValueError('不支援的算式')
+    return w(ast.parse(x.strip(),mode='eval').body)
 def calc(ls):
     e=[]
     for l in ls:
@@ -59,7 +73,7 @@ def calc(ls):
         x=q[0].replace('×','*').replace('÷','/').replace('−','-').replace('^','**').replace(',','').replace('$','');x=re.sub(r'(\d+(?:\.\d+)?)\s*%',r'(\1/100)',x)
         v=q[-1].replace(',','').replace('$','').replace('−','-').strip()
         if not re.fullmatch(r'[\d.+\-*/() ]+',x) or len(x)>200 or re.search(r'\*\*\s*\d{3,}',x) or not re.fullmatch(r'-?\d+(\.\d+)?',v):continue
-        try:a=eval(x,{'__builtins__':{}});v=float(v)
+        try:a=num(x);v=float(v)
         except Exception:continue
         # 容許四捨五入和百分比寫法
         if not any(abs(a*k-v)<=max(.008*abs(a*k),.006) for k in(1,100)):e.append(f'計錯：{l}，正確是 {a:.4f}，正文也要一起改')
