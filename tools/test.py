@@ -30,7 +30,7 @@ with sync_playwright() as p:
         print(pg.inner_text('.end').replace('\n',' '));pg.click('.bar .pri');pg.fill('#say','測試<b>');pg.click('#ans');pg.click('#fin');pg.wait_for_timeout(80);print(pg.inner_text('.week p'))
         go(pg,'exam/wrong');print('錯題',len(pg.query_selector_all('.qz')));go(pg,'review');pg.click('#sh');pg.click('[data-r="1"]')
         go(pg,'lesson/sdshift/2');pg.evaluate("()=>{const i=document.querySelector('[data-i=d]');i.value=20;i.dispatchEvent(new Event('input',{bubbles:true}))}");print('圖',pg.inner_text('#sdv .res'))
-        go(pg,'brief');pg.click('#ex');pg.click('mark');print('簡報',len(pg.query_selector_all('mark')),pg.inner_text('#tip b'));pg.click('#go')
+        go(pg,'me');print('舊三句',  '以前寫過的三句話' in pg.inner_text('#app'));go(pg,'brief');pg.click('details.ans summary');pg.click('#ex');pg.click('mark');print('簡報',len(pg.query_selector_all('mark')),pg.inner_text('#tip b'));pg.click('#go')
         pg.reload();print('重開後',pg.evaluate("Object.keys(JSON.parse(localStorage.panwai).done).length"))
     if MODE=='sync':
         G={};n=[0]
@@ -46,19 +46,19 @@ with sync_playwright() as p:
         cs=[b.new_context(),b.new_context()];[c.route('https://api.github.com/**',api) for c in cs];A,Z=page(cs[0]),page(cs[1])
         st=lambda q:q.evaluate("JSON.parse(localStorage.panwai||'{}')")
         A.evaluate("localStorage.setItem('nihongo-gist',JSON.stringify({token:'tok',id:'x'}))")
-        go(A,'lesson/scarcity/6');A.click('#fin');go(A,'today');A.fill('#g0','電腦寫的');A.click('#sv');go(A,'exam/0');A.query_selector('.qz [data-k="2"]').click()
+        go(A,'lesson/scarcity/6');A.click('#fin');go(A,'today');A.click('.pick [data-a="1"]');go(A,'exam/0');A.query_selector('.qz [data-k="2"]').click()
         go(A,'me');A.click('#gn');A.wait_for_selector('#sy');print('A',A.inner_text('.okc'))
         go(Z,'lesson/sd/6');Z.click('#fin');go(Z,'me');Z.fill('#tk','bad');Z.click('#gc');Z.wait_for_timeout(200);print('壞權杖',Z.inner_text('#toast'),Z.evaluate("localStorage.getItem('panwai-gist')"))
-        Z.fill('#tk','tok');Z.click('#gc');Z.wait_for_selector('#sy');s=st(Z);print('Z 有',sorted(s['done']),s['log'],len(s['wrong']))
-        w=list(s['wrong'])[0];go(Z,'exam/wrong');Z.query_selector('.qz [data-k="1"]').click();go(Z,'today');Z.fill('#g0','手機後來改的');Z.click('#sv');go(Z,'me');Z.click('#sy');Z.wait_for_timeout(200)
-        A.click('#sy');A.wait_for_timeout(200);s=st(A);print('A 有',sorted(s['done']),s['log'],'錯題',s['wrong']);assert s['wrong']=={} and '手機後來改的' in str(s['log']) and len(s['done'])==2
-        raw=str(G);print('雲端明文外洩',any(x in raw for x in('手機','scarcity','tok')),'檔案數',len(G))
+        Z.fill('#tk','tok');Z.click('#gc');Z.wait_for_selector('#sy');s=st(Z);print('Z 有',sorted(s['done']),s['talk'],len(s['wrong']))
+        w=list(s['wrong'])[0];go(Z,'exam/wrong');Z.query_selector('.qz [data-k="1"]').click();go(Z,'today');Z.click('#nxt');Z.click('.pick [data-a="0"]');go(Z,'me');Z.click('#sy');Z.wait_for_timeout(200)
+        A.click('#sy');A.wait_for_timeout(200);s=st(A);print('A 有',sorted(s['done']),s['talk'],'錯題',s['wrong']);assert s['wrong']=={} and len(s['talk'])==2 and len(s['done'])==2
+        raw=str(G);print('雲端明文外洩',any(x in raw for x in('talk','scarcity','tok')),'檔案數',len(G))
         # 兩邊不停互推？
         c=[0];cs[0].on('request',lambda r:c.__setitem__(0,c[0]+(r.method=='PATCH')));A.click('#sy');A.wait_for_timeout(200);A.click('#sy');A.wait_for_timeout(200);print('無改動時上傳次數',c[0])
     if MODE=='shots':
         for r,w,dk in[x.split('@') for x in sys.argv[3:]]:
             pg=page(w=int(w));pg.emulate_media(color_scheme='dark' if dk=='d' else 'light')
             pg.evaluate(f'window.__n={os.environ.get("N","3")}');pg.evaluate("n=>{const ids=n.slice(0,window.__n||3);localStorage.panwai=JSON.stringify({done:Object.fromEntries(ids.map(i=>[i,new Date().toLocaleDateString('sv')])),step:{sdshift:1}})}",[l['id'] for l in D['lessons']]);pg.reload();go(pg,r,900)
-            if r=='brief':pg.click('#ex');pg.click('mark')
+            if r=='brief':pg.click('mark')
             pg.screenshot(path=f"{OUT}/{r.replace('/','_')}_{w}{dk}.png");pg.close()
     print(MODE,'errors',sorted(set(err)));b.close()

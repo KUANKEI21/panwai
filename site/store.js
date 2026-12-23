@@ -1,14 +1,15 @@
 // 進度＋加密同步。每個改動記時間（S.at），兩部裝置合併時取較新的一邊
 import D from'./data.js';import{toast}from'./util.js';
 export const L=Object.fromEntries(D.lessons.map((l,i)=>[l.id,{...l,n:i+1}])),T=Object.fromEntries(D.terms.map(t=>[t.t,t])),IV=[1,3,7,16,35,80];
-const isDay=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x),own=Object.hasOwn,KINDS=['cards','wrong','say','log'];
-export function clean(o){const r={done:{},cards:{},wrong:{},say:{},log:{},exam:{},step:{},at:{},pace:5,brief:''};if(!o||typeof o!=='object')return r;const E=k=>Object.entries(o[k]&&typeof o[k]==='object'?o[k]:{});
+const isDay=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x),own=Object.hasOwn,KINDS=['cards','wrong','say','log','talk'];
+export function clean(o){const r={done:{},cards:{},wrong:{},say:{},log:{},talk:{},exam:{},step:{},at:{},pace:5,brief:''};if(!o||typeof o!=='object')return r;const E=k=>Object.entries(o[k]&&typeof o[k]==='object'?o[k]:{});
  for(const[k,v]of E('done'))if(own(L,k)&&isDay(v))r.done[k]=v;
  for(const[k,v]of E('step'))if(own(L,k)&&Number.isInteger(v)&&v>=0&&v<9)r.step[k]=v;
  for(const[k,v]of E('cards'))if(own(T,k)&&v&&isDay(v.d)&&Number.isInteger(v.i)&&v.i>=0&&v.i<IV.length)r.cards[k]={i:v.i,d:v.d};
  for(const[k,v]of E('wrong')){const[a,b]=k.split('/');if(own(L,a)&&L[a].Q[+b]&&v)r.wrong[a+'/'+(+b)]=1}
  for(const[k,v]of E('say'))if(own(L,k))r.say[k]=String(v).slice(0,4000);
  for(const[k,v]of E('log'))if(isDay(k)&&Array.isArray(v))r.log[k]=[0,1,2].map(i=>String(v[i]??'').slice(0,2000));
+ for(const[k,v]of E('talk'))if(/^\w{1,20}\/\d$/.test(k)&&Array.isArray(v)&&isDay(v[0]))r.talk[k]=[v[0],v[1]?1:0];
  for(const[k,v]of E('exam'))if((k==='all'||D.parts[k])&&v>=0&&v<=100)r.exam[k]=+v;
  const now=Date.now()+6e5;for(const[k,v]of E('at'))if(k.length<80&&Number.isFinite(v)&&v>0&&(k==='pace'||KINDS.includes(k.split('|')[0])))r.at[k]=Math.min(v,now);
  if([3,5,7].includes(o.pace))r.pace=o.pace;r.brief=String(o.brief??'').slice(0,20000);return r}
