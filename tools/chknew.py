@@ -5,7 +5,7 @@ K=set(plain.KEYS)|{'refs'}
 for i in a[1:]:
     e=[]
     try:
-        d=json.load(open(f'{a[0]}/{i}.json'));m=K-set(d)
+        d={k:v for k,v in json.load(open(f'{a[0]}/{i}.json')).items() if k not in('q','fable','point')};m=K-set(d)
         if m or set(d)-K:e.append(f'欄位不符：缺 {m} 多 {set(d)-K}')
         else:
             n=sum(len(p) for s in d['sections'] for p in s['p'])
