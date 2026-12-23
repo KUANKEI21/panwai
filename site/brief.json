@@ -1,39 +1,39 @@
 {
- "date": "2026-12-22",
- "sum": "美國國會正式通過限制中國取得 AI 晶片的法案，晶片股受壓；市場靜待明晚 Core PCE 通脹數據；BTC 回落 2.6%。",
+ "date": "2026-12-23",
+ "sum": "20 年期美債拍賣需求疲弱、中標利率 5.44%，Nvidia 被降級、晶片股受壓；資金離開 AI 股，轉入比特幣與黃金。",
  "secs": [
   {
    "h": "市況",
-   "b": "（原快照抓取失敗，以下為 10:00 JST 即時報價：Yahoo Finance）\n• 納指期貨 28,145.5（-0.11%）｜黃金 3,631.7（-0.12%）｜BTC 44,865.6（-2.60%）｜VIX 17.00（-2.24%）｜美債10年利率 5.01%（較上日 +0.03 個百分點）\n\nVIX 跌＝市場無咁驚；但美債 10 年利率企在 5% 以上，係估值最大壓力來源。BTC 單日跌 2.6%，年尾弱勢未變。"
+   "b": "（CNBC 抓取失敗，數字改取 Yahoo Finance）\n納指期貨 27,863（+0.17%）｜黃金 3,620（+0.35%）｜BTC 47,419（+5.3%）｜VIX 17.35（+2.1%）｜美債 10 年利率 5.01%（+0.02%）\nVIX 是恐慌指數（衡量市場預期未來一個月美股波幅）：17 仍屬偏低，市場只是略為緊張。10 年利率企於 5% 以上，是壓住高估值科技股的背景。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "• 12-23 00:00（今晚）CB 消費者信心，預期 101.6／前值 103.3 —— 量度美國人對經濟嘅信心；高過預期利好股市，低過預期＝消費轉弱訊號。\n• 12-23 22:30（明晚）Core PCE 月率，預期 0.2%／前值 0.3% —— 聯儲局最重視嘅通脹指標；高過預期＝利率預期升＝股市同黃金受壓。\n• 12-23 22:30（明晚）Final GDP 季率，預期 4.3%／前值 4.3% —— 第三季經濟增長終值，通常市場反應細。"
+   "b": "• 22:30 核心 PCE 物價指數 m/m（聯儲局最重視的通脹指標，預期 +0.2%，前值 +0.3%）→ 高於預期＝更難減息＝股、金受壓。\n• 明日 10:05 日本央行行長植田講話 → 日圓波幅可能加大。"
   },
   {
    "h": "交易／美股",
-   "b": "• 美國國會通過對華 AI 晶片出口管制：參議院週末通過，眾議院週一表決過關，限制外國取得美國 AI 晶片。\n↳ 晶片股週一明顯受壓，即使大市上升；NQ 內部結構比指數表面弱，留意開市後半導體股走向。\n🔗 https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories\n🔗 https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china\n\n• 歐洲時段：股市延續上週反彈，美元走弱，聖誕週開局。\n↳ 美元弱通常利好黃金；金價目前在高位窄幅上落。\n🔗 https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/\n\n• 聯儲局宣布：大型及最複雜銀行的額外資本要求，維持 2026 年水平至 2027 年底。\n↳ 銀行唔需要再加資本，對銀行股偏利好，對整體大市中性。\n🔗 https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm\n\n• 私營信貸（直接借錢俾企業嘅基金）捱過差劣一年，但違約正在上升（Economist）。\n↳ 信貸市場裂縫係年末避險情緒嘅潛在來源，唔好當低 VIX 等於無風險。\n🔗 https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis"
+   "b": "• Nvidia 被 S&P 由 AAA 下調至 AA-（展望負面）；同日美國國會通過 MATCH Act 收緊對華晶片，Nvidia、ASML 及韓國晶片股下滑\n↳ 晶片股佔納指權重高，是今日 NQ 反彈的主要阻力；北京可能趁亞洲時段反制，留意突發消息。\n🔗 https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/\n🔗 https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories\n• 美國拍賣 130 億美元 20 年期國債，中標利率 5.440%，認購偏冷\n↳ 長息高對高估值科技股與黃金都是逆風；今日金價仍升，反映避險買盤大於利率壓力。\n🔗 https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/\n• 美國 12 月消費者信心 92.2，遠低於預期 102.0\n↳ 消費轉弱會加大減息押注，但同時是經濟放緩訊號，對股指是兩面刃。\n🔗 https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/"
   },
   {
    "h": "BTC／加密",
-   "b": "• Strategy（Michael Saylor 公司）本週買量增三倍：買入 1,500 BTC（6,830 萬美元），另動用 3.28 億美元回購 STRC 優先股，資金來自 6.3 億美元 MSTR 賣股。\n↳ 買盤靠賣股集資支撐，係需要留意嘅訊號。\n🔗 https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase\n\n• Decrypt 年度統計：Bitcoin 2026 年跌近一半，中位數幣種跌 65%，只有少數同回購、AI、隱私相關嘅代幣有得升。\n↳ 對應今日 BTC 再跌 2.6%：弱勢年尾，反彈當反彈處理。\n🔗 https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
+   "b": "• 比特幣升 5.3% 至約 47,400；分析機構指期貨期權倉位（以幣計）創新高，大部分比特幣屬虧本持倉，「槓桿未離開市場」\n↳ 升勢由槓桿推動，急上急落，追價風險高。\n🔗 https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k\n• 交易所 Paribu 熱錢包出事後暫停提款，創辦人稱客戶資金安全、大部分資產在冷錢包\n↳ 再次提醒託管風險，大額不宜留在單一交易所。\n🔗 https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
   },
   {
    "h": "AI",
-   "b": "• Anthropic 發布新 Sonnet 同 Opus（Claude 5.6），加強 3D 能力，兩款價格不變。\n↳ API 單價不變，可以直接試新模型，唔使改成本預算。\n🔗 https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/\n🔗 https://simonwillison.net/2026/Dec/21/claude-5-6/\n\n• OpenAI 啟動 Voyager 計劃，向企業同研究機構先行提供未發布嘅前沿模型，第一個係 GPT-Ada（已用嚟攻物理學幾十年舊題）。\n↳ 前沿模型改為「先開放俾合作夥伴」嘅分發模式。\n🔗 https://openai.com/index/voyager\n🔗 https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/\n\n• OpenAI 推出 GPT-6.2 Cyber 並放寬對資安專業人士嘅限制；同日微軟 CEO Nadella 發文炮轟 AI 實驗室製造資安危機再從中賺錢。\n↳ 兩邊講法並列——OpenAI：幫防守方更快修補漏洞／Nadella：AI 實驗室自製危機再食其利。\n🔗 https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/\n🔗 https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/\n\n• Google Antigravity 推出手機版：agent 在雲端執行，亦可遠端操作本機電腦（ITmedia）。\n↳ 手機都可以派 agent 長跑，唔再綁住部電腦。\n🔗 https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/"
+   "b": "• Anthropic 試行為 AI 自我改進設「速度限制」：新模型 14 日內不准用於提升 AI 能力的研究\n↳ 大廠開始自我設閘，新模型能力躍升可能慢一些，但更可預測。\n🔗 https://www.itmedia.co.jp/news/articles/2612/23/2000004317/\n• Claude 5.6 Sonnet 與 Opus 推出，Simon Willison 已寫評測，標題提到「前提是 Anthropic 肯讓你用」\n↳ 你以 Claude 為主力，換模型前留意額度與地區政策有否改變。\n🔗 https://simonwillison.net/2026/Dec/21/claude-5-6/\n• Cognition 把 coding agent Devin 搬到 iPhone／iPad，可在手機派任務、審 PR、合併代碼\n↳ 手機派 coding 任務變得可行。\n🔗 https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
   },
   {
    "h": "日本視角",
-   "b": "• 日本計劃快速擴大再生能源建設，以應付 AI 數據中心用電（Nikkei Asia）。\n↳ AI 基建由晶片延伸到電力，日本電力投資係中期主題。\n🔗 https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers"
+   "b": "• 日本考慮放寬銀行與證券公司之間的「防火牆」規定（防止同集團內交叉銷售客戶資料）\n↳ 利好日本大型金融集團股；對日圓與 NQ 直接影響小。\n🔗 https://asia.nikkei.com/business/finance/japan-weighs-easing-firewall-regulations-on-bank-securities-operations"
   },
   {
    "h": "興趣",
-   "b": "• 大魚聊電動：Tesla 公開 250 億美元德州版圖，由鋰精煉到晶片廠全部自建。\n🔗 https://www.youtube.com/watch?v=VNXoHg8KGgs"
+   "b": "• 瑞士不足一個月就核准 Tesla 輔助駕駛，比德國法國更早開放訂閱\n🔗 https://www.youtube.com/watch?v=7a6Gyr7kTq0\n• SpaceX 星艦第 16 次試飛，用「筷子」成功接回助推器\n🔗 https://www.youtube.com/watch?v=1y9OQaJXl40"
   },
   {
    "h": "今日值得睇",
-   "b": "• TRADEPRO Academy｜My Full NQ Strategy: How I Build My Daily Trading Plan（NQ 課程第 5 集）—— 英文，直接對照自己每日 NQ 交易計劃嘅框架。\n🔗 https://www.youtube.com/watch?v=5D7erNd8Xxk"
+   "b": "• Benjamin Cowen《Bitcoin: An Expression of Excess Liquidity》：用全球流動性解釋 BTC 走勢，適合今天校準框架。\n🔗 https://www.youtube.com/watch?v=XxW1KzUENe4"
   }
  ],
- "concept": "鎮上一位老商人專門預先買下果園未來十年的收成。以往銀行定存利息兩厘，他計算過，出價十萬買下。今年銀行利息加到五厘，同一片果園、同樣的收成，他再算一次：錢留在銀行收息更划算，於是他對果園主人說：「今年的收成我一樣要，但未來幾年的收成，我只肯出八萬。」果園主人拿帳簿來講：收成少一粒、訂單少一張都沒有。可是鎮上的做市商已經改價，個個買家都跟住只出八萬。年輕果農不明白——收成一樣，為何價錢瘦了一圈。\n\n↳ 這就是*折現率*：10 年美債利率今日 5.01%，一升，未來每一筆盈利折返今日就縮水，盈利隔得愈遠（科技股）縮得愈多；明晚 Core PCE 就係決定利率預期嘅數據。\n↳ 比喻失效處：果園收成固定可數，公司盈利可升可跌；現實中利率升同時推高風險溢價，故事只用了一個利率。"
+ "concept": "鎮上拍賣行拍賣一張十年後才付款的借據，入場者少，最後肯借的基金經理要求每期多收半個百分點。街尾的做市商立刻改告示：同一批十年後才到手的貨，今日要標低一些才有人接。追價散戶問：貨沒變，為何要跌價？做市商答：買家每期要多收，未來那批貨在他眼裡就不值今日這麼多。\n點名：折現。未來盈利要用今日利率折算成現值；折現率升，越遠的盈利縮水越多——今日 20 年期拍賣利率 5.44%，最受壓的是盈利在多年後的高估值科技股。\n比喻失效處：現實還有盈利增長、回購與避險情緒，利率升不等於股票必跌，今日納指期貨仍微升。"
 }
