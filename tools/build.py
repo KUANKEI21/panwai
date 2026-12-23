@@ -43,7 +43,7 @@ for l in open(C+'syllabus.txt'):
         i,t,m,g=l.split('|');f=C+'core/'+i+'.json'
         if not os.path.exists(f):miss.append(i);continue
         assert i not in ids,i
-        d=json.loads(open(f).read().replace('甚麼','什麼').replace('爲','為').replace('裏','裡'));AL.append({'id':i,'k':1,'p':len(parts)-1,'q':d['q'],'name':t,'g':g,'m':m.split(),'S':d['fable'],'N':d['point'],'Q':d['quiz'],**{k:d[k] for k in('goals','sections','example','market','limits','summary','practice')}})
+        d=json.loads(open(f).read().replace('甚麼','什麼').replace('爲','為').replace('裏','裡'));AL.append({'id':i,'k':1,'p':len(parts)-1,'q':d['q'],'name':t,'g':g,'m':m.split(),'S':d['fable'],'N':d['point'],'Q':d['quiz'],**({'refs':d['refs']} if d.get('refs') else {}),**{k:d[k] for k in('goals','sections','example','market','limits','summary','practice')}})
         parts[-1]['l'].append(i)
         for n,en,x in d['terms']:
             n=re.sub(r'\s*[（(].*?[)）]','',n).strip();en=en.strip()
@@ -54,6 +54,7 @@ for l in open(C+'syllabus.txt'):
 assert not APP,('應用課沒排進課綱',list(APP))
 if miss:print('!! 未有教案',miss)
 L=AL
+while parts and not parts[-1]['l']:print('!! 暫時隱藏',parts.pop()['t'])
 S=[]
 for l in open(C+'scen.txt'):
     l=l.rstrip('\n')

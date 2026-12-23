@@ -34,7 +34,7 @@ const b64=u=>{let s='';for(const x of u)s+=String.fromCharCode(x);return btoa(s)
 const key=async()=>crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode('panwai|'+gist.token)),'AES-GCM',false,['encrypt','decrypt']);
 const seal=async()=>{const iv=crypto.getRandomValues(new Uint8Array(12));return JSON.stringify({enc:1,iv:b64(iv),data:b64(new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await key(),new TextEncoder().encode(JSON.stringify(S)))))})};
 const open=async t=>{try{const j=JSON.parse(t);return clean(JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:un(j.iv)},await key(),un(j.data)))))}catch{throw Error('KEY')}};
-const body=async()=>JSON.stringify({description:'盤外學習進度（已加密）',public:false,files:{[FN]:{content:await seal()}}});
+const body=async()=>JSON.stringify({description:'行情源碼學習進度（已加密）',public:false,files:{[FN]:{content:await seal()}}});
 const find=async()=>(await gh('/gists?per_page=100')).filter(x=>x.files?.[FN]).sort((a,b)=>a.created_at<b.created_at?-1:1)[0]?.id;
 const canon=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort(([a],[b])=>a<b?-1:1)):v);
 export async function sync(strict){if(!gist?.id)return;if(busy){again=true;return}busy=true;clearTimeout(tm);last=Date.now();status='同步中';let er=null;
