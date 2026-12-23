@@ -1,0 +1,92 @@
+# 部|標題|說明；教科課 id|主題|教科書模組(e=經濟學原理3e f=金融學原理2e)|圖；@ 應用課 id…
+#P 第一部　微觀經濟學|人怎樣取捨，價格怎樣形成，公司怎樣賺錢。
+scarcity|稀缺、機會成本與生產可能曲線|e63580 e63594 e63610|
+trade1|分工與比較優勢|e63823|
+sd|需求、供給與均衡價格|e63601|sd
+sdshift|曲線移動：分析市場變化的四步法|e63602 e63603|sd
+control|價格上限、下限與市場效率|e63604 e63605|sd:價格,數量:cap
+elastic|需求與供給的價格彈性|e63916 e63925|sd
+@ supply
+cost|成本、會計利潤與經濟利潤|e63677 e63679|
+compete|完全競爭市場|e63837 e63896|
+monopoly|壟斷、寡頭與進入門檻|e63913 e63942 e63856|
+labor|勞動市場與工資|e63596 e63937|sd:工資,就業人數
+info|資訊不對稱與保險|e63684 e63685|
+behave|行為經濟學：人為什麼不理性|e63892|
+#P 第二部　宏觀經濟學|整個經濟怎樣量度，為什麼有繁榮、衰退和通脹。
+gdp|GDP 怎樣計算|e63719|
+realgdp|名義與實質：扣除物價|e63724|
+cycle|經濟周期：擴張、頂峰、衰退、谷底|e63727 f00020|
+prod|長期增長與生產力|e64108 e64112|
+unemp|失業率怎樣計算|e64100|
+unemp2|周期性失業與自然失業率|e64090 e64098|
+@ jobs
+cpi|物價指數怎樣編製|e64146 e64154|
+inflcost|通脹傷害誰、幫了誰|e64139|
+@ inflation
+bop|貿易差額與資金流動|e64147 e64155|
+adas|總需求與總供給模型|e63807|sd:物價水平,實質 GDP
+adshift|需求衝擊與供給衝擊|e63808 e63809 e63810|sd:物價水平,實質 GDP
+@ oil
+phillips|菲利普斯曲線：通脹與失業的取捨|e63852|
+schools|凱恩斯學派與新古典學派|e63851 e63804|
+@ readdata growth regime
+#P 第三部　貨幣、央行與財政|錢從哪裡來，央行怎樣控制它，政府借錢有什麼後果。
+money|什麼是貨幣：功能、M1 與 M2|e63711 e63712|
+bank|銀行怎樣創造貨幣|e63713 e63714|
+loanable|利率是怎樣決定的：資金的供求|e63597 f00021|sd:利率,借貸金額
+@ interest
+centralbank|中央銀行與聯儲局的結構|e63726|
+bankrun|銀行擠提、監管與最後貸款人|e63945|
+tools|貨幣政策工具|e63944|
+@ fed
+transmit|貨幣政策怎樣傳到經濟|e63941|
+pitfall|貨幣政策的限制與滯後|e63943|
+@ surprise liquidity
+fx|外匯市場怎樣運作|e64200|
+fxmove|匯率為什麼升跌|e64192 f00022|sd:匯率,外匯數量
+@ dollar
+fxpolicy|匯率制度與匯率的宏觀影響|e64196 e64198|
+@ boj carry
+fiscal|政府預算、赤字與國債|e63972 e63973|
+crowd|政府借貸與擠出效應|e64118|sd:利率,借貸金額
+#P 第四部　金融學：債券與股票|怎樣為未來的錢定價，再用來看國債、公司和指數。
+finmkt|金融市場與公司集資|f00006 e63861|
+tvm|貨幣的時間價值|f00047 f00048|
+@ discount
+annuity|年金與永續現金流|f00052 f00053|
+npv|淨現值：一項投資值不值得|f00100|
+bond|債券的結構|f00061|
+bondval|債券定價|f00062|
+@ bondprice tenor auction
+yieldcurve|收益率曲線的理論|f00063|
+@ curve realrate
+bondrisk|利率風險與違約風險|f00064|
+@ credit
+income|損益表|f00031|
+balance|資產負債表與現金流量表|f00032 f00035|
+ratio|市值比率與杜邦分析|f00044 f00045|
+@ earnings
+ddm|股息折現模型|f00068|
+dcf|現金流折現模型|f00069|
+@ valuation nasdaq
+emh|有效市場假說|f00071|
+#P 第五部　風險、統計與衍生工具|用數字描述風險，再看期貨和期權怎樣轉移風險。
+spread|平均、方差與標準差|f00078 f00079|
+dist|常態分布與它的不足|f00081 f00082|
+@ vix
+riskret|單一資產的風險與回報|f00093|
+diversify|投資組合與分散風險|f00094|
+capm|系統風險、Beta 與 CAPM|f00095|
+corr|相關不是因果|f00086|
+regress|線性回歸怎樣讀|f00087|
+history|股票與債券的歷史回報|f00075 f00076|
+@ riskoff flows
+hedge|商品風險、遠期、期貨與期權|f00127 f00128|
+hedge2|匯率風險與利率風險的對沖|f00129 f00130|
+@ leverage option premium zerodte gamma
+#P 第六部　國際經濟與綜合判讀|把學過的模型合起來，讀真正的市場。
+protect|關稅、配額與貿易政策|e63829 e63835|sd
+worldinfl|各國的通脹與國際收支|e64124 e64126|
+infhist|通脹歷史與各類資產|f00074|
+@ geopolitics gold bitcoin playbook speak

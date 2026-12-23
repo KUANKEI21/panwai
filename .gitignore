@@ -1,0 +1,5 @@
+tools/STATUS.md
+tools/all.json
+__pycache__/
+.DS_Store
+.claude/
