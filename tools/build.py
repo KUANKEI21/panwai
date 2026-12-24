@@ -73,6 +73,11 @@ assert set(H)=={l['id'] for l in L},set(H)^{l['id'] for l in L}
 for l in L:
     assert set(H[l['id']])==set('gmlx'),l['id'];l['H']=H[l['id']]
     if not l.get('k'):l['sections']=json.load(open(C+'app/'+l['id']+'.json'))['sections'];l.pop('E')
+# 講課圖（content/figs/*.py）：每堂至少一幅
+sys.path.insert(0,R+'/tools');import figs
+FG=figs.load();assert set(FG)=={l['id'] for l in L},set(FG)^{l['id'] for l in L}
+for l in L:
+    l['F']=FG[l['id']];assert all(f['i']<len(l['sections']) for f in l['F']),l['id']
 S=[]
 for l in open(C+'scen.txt'):
     l=l.rstrip('\n')
