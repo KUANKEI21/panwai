@@ -5,7 +5,7 @@ const isDay=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x),own=Object.hasOw
 export function clean(o){const r={done:{},cards:{},wrong:{},say:{},log:{},talk:{},exam:{},step:{},at:{},pace:5,brief:''};if(!o||typeof o!=='object')return r;const E=k=>Object.entries(o[k]&&typeof o[k]==='object'?o[k]:{});
  for(const[k,v]of E('done'))if(own(L,k)&&isDay(v))r.done[k]=v;
  for(const[k,v]of E('step'))if(own(L,k)&&Number.isInteger(v)&&v>=0&&v<9)r.step[k]=v;
- for(const[k,v]of E('cards'))if(own(T,k)&&v&&isDay(v.d)&&Number.isInteger(v.i)&&v.i>=0&&v.i<IV.length)r.cards[k]={i:v.i,d:v.d};
+ for(const[k,v]of E('cards'))if((own(T,k)||k[0]==='§'&&own(L,k.slice(1)))&&v&&isDay(v.d)&&Number.isInteger(v.i)&&v.i>=0&&v.i<IV.length)r.cards[k]={i:v.i,d:v.d};
  for(const[k,v]of E('wrong')){const[a,b]=k.split('/');if(own(L,a)&&L[a].Q[+b]&&v)r.wrong[a+'/'+(+b)]=1}
  for(const[k,v]of E('say'))if(own(L,k))r.say[k]=String(v).slice(0,4000);
  for(const[k,v]of E('log'))if(isDay(k)&&Array.isArray(v))r.log[k]=[0,1,2].map(i=>String(v[i]??'').slice(0,2000));

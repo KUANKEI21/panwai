@@ -55,6 +55,24 @@ assert not APP,('應用課沒排進課綱',list(APP))
 if miss:print('!! 未有教案',miss)
 L=AL
 while parts and not parts[-1]['l']:print('!! 暫時隱藏',parts.pop()['t'])
+# 應用課的故事式講課（content/app）＋每堂的懸念題與記憶掛鉤（hooks.txt）
+H={};h=None
+for n,l in enumerate(open(C+'hooks.txt'),1):
+    l=l.rstrip('\n');k,v=l[:1],l[2:]
+    if re.match(r'#[a-z]',l):h=H[l[1:]]={};continue
+    if not l or k=='#':continue
+    if k=='?':
+        h['g']=v.split('|');assert len(h['g'])==5 and len(set(h['g'][1:4]))==3,(n,l)
+        z=[len(x) for x in h['g'][1:4]]
+        if z[0]>1.7*max(z[1:])+2:print('正確選項太長',n,l)
+    elif k=='=':h['m']=[x.split('>') for x in v.split(';')];assert 3<=len(h['m'])<=4 and all(len(x)==2 for x in h['m']),(n,l)
+    elif k=='~':h['l']=v;assert len(v)<=24,(n,l)
+    elif k=='!':h['x']=v
+    else:sys.exit(f'? hooks {n}')
+assert set(H)=={l['id'] for l in L},set(H)^{l['id'] for l in L}
+for l in L:
+    assert set(H[l['id']])==set('gmlx'),l['id'];l['H']=H[l['id']]
+    if not l.get('k'):l['sections']=json.load(open(C+'app/'+l['id']+'.json'))['sections'];l.pop('E')
 S=[]
 for l in open(C+'scen.txt'):
     l=l.rstrip('\n')
