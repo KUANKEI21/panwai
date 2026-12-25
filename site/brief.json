@@ -1,39 +1,39 @@
 {
- "date": "2026-12-24",
- "sum": "美國 11 月核心通脹 3.4%，交易員為 1 月加息 0.25 厘定價 85% 機會；美中延長貿易休戰半年，AI 股反彈。",
+ "date": "2026-12-25",
+ "sum": "今日重點：聖誕節美股休市，場外期指與黃金造好；市場主線是特朗普預告簽署大範圍晶片出口管制，以及中美 1 月 1 日晶片期限。",
  "secs": [
   {
    "h": "市況",
-   "b": "（CNBC 未能抓取，數字來自 TradingView）\n納指期貨 28,100（−0.15%）｜黃金 3,627（+0.23%）｜BTC 47,054（+0.10%）｜VIX 15.68（−9.6%）｜美債 10 年利率 5.015%（−0.06%）\nVIX（恐慌指數）由 17.35 跌至 15.68＝市場沒那麼恐慌；美債 10 年利率（美國政府 10 年期借貸利率）5.015%，維持在 5% 以上，仍壓住高估值科技股。平安夜美股半日市，成交薄。"
+   "b": "（現貨休市，以下為場外期貨與 24 小時市場報價）\n納指期貨 28,272.5（+0.46%，+130 點）／黃金 3,646.7（+0.78%）／BTC 49,353.6（+0.34%）／VIX 14.82（−5.48%）／美債 10 年利率 5.028%（+0.20%）\nVIX 14.8 偏低，表示市場未算恐慌；但 10 年利率企在 5% 以上，仍是壓住高估值股票的主因。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "• 10:05 日本央行行長植田講話（美元兌日圓 161.8）— 偏鷹（傾向加息）＝日圓走強，日股與出口股受壓；日圓急升會迫「借日圓買美股」的資金平倉，NQ 亦會跟跌。\n• 明日 08:30 東京核心 CPI（預期 3.2%，前值 2.9%）— 高於預期＝更相信日本加息＝日圓買盤。"
+   "b": "• 08:30 東京核心 CPI（撇除生鮮食品的日本通脹）：預測 3.2%、前值 2.9%。高過預期＝日圓轉強、日本央行更難不加息；素材未附實際公布值。今日美股休市，影響會留到星期一開市。"
   },
   {
    "h": "交易／美股",
-   "b": "• 美中貿易休戰延長 6 個月至 7 月 10 日；此前美國通過收緊對華晶片出口法案，中國傳出考慮限制稀土出口\n↳ 短線移除一個風險，但 1 月 1 日的晶片新規是下一個考驗，晶片股與稀土股仍會被消息牽動。\n🔗 https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says\n🔗 https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/\n• 美國 11 月核心 PCE 通脹（聯儲局最看重的通脹指標，剔除食品與能源）3.4%，符合預期，2023 年以來最高；初領失業救濟 18.1 萬（預期 19 萬）\n↳ 通脹未退、就業仍強 → 交易員為 1 月加息 0.25 厘定價 85%，是 NQ 最大壓力。\n🔗 https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/\n• 美國拍賣 240 億美元 5 年期 TIPS（抗通脹國債），中標實質利率 2.712%，2008 年以來最高\n↳ 實質利率高＝持有黃金（無息）的機會成本高，金價長線阻力。\n🔗 https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/"
+   "b": "• 特朗普預告簽署大範圍晶片出口管制，美股期指下跌。\n↳ 晶片股權重高，NQ 對這類消息最敏感；措施細節未出，短線屬頭條風險。\n🔗 https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/\n• 中美貿易休戰延長至 7 10 日，但 1 月 1 日的晶片期限才是第一個考驗。\n↳ 兩股力量方向相反：休戰延長利好，期限未拆則是 1 月首週的波動來源。\n🔗 https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/\n• 11 月美國核心 PCE 按年 3.4%，與預期一樣；同日新屋銷售 56.2 萬，遠低於預期 65 萬。\n↳ 通脹未降、樓市轉弱：利率難快速回落，這是利率壓住估值的證據。\n🔗 https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/ ／ https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/\n• 美國財政部拍賣 240 億美元 5 年期 TIPS（跟通脹掛鈎的國債），中標利率 2.712%。\n↳ 需求正常、債市未失序；但實質利率高，持有黃金的機會成本仍在。\n🔗 https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/"
   },
   {
    "h": "BTC／加密",
-   "b": "• 比特幣 47,054；12 月現貨 ETF 淨流出約 20 億美元，週二曾因 Anthropic 量子研究短暫升穿 49,000\n↳ ETF 流出＝持續被動賣壓；49,000 是反彈要過的關。\n🔗 https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises\n• Decrypt：Claude 稱 Zcash 是「史上最先進的密碼學」，ZEC 單日雙位數上升\n↳ AI 一句評語就能推動幣價，升得快、散得也快。\n🔗 https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
+   "b": "• 比特幣逼近 5 萬美元，地緣緊張緩和帶動反彈；但聖誕期間成交薄、ETF 需求弱，反彈有風險。\n↳ 假期流動性低，止蝕容易被連環觸發，倉位要比平日更細。\n🔗 https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks\n• 美國財政部定案穩定幣監管規則：合資格州牌照發行商可繼續營運最多 12 個月，等聯邦審核。\n↳ 這是規則釐清，不是新增需求，短期對 BTC 價格影響有限。\n🔗 https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
   },
   {
    "h": "AI",
-   "b": "• Anthropic 股價升 10%，重返 2 萬億美元市值；本週推出 Claude Opus 5.6 與 Sonnet 5.6，Opus 5.6 登上至少一個排行榜第一，每 token 價格不變\n↳ 能力升、單價不變＝同一份額度做更多；轉用 5.6 前留意額度與地區政策。\n🔗 https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e\n• The Information：OpenAI 2027 年算力開支最少 900 億美元，2028 年 1,200–1,600 億，或被迫提前 IPO\n↳ 巨額算力合約是上游大單，但 2026 年現金流失 450 億，燒錢速度是 AI 股波動根源。\n🔗 https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/\n• Cloudflare：12 月事故應變求助量激增 3,000%，黑客用自主 AI 工具攻擊\n↳ 攻擊成本大跌，API key 與 agent 憑證要收好。\n🔗 https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   "b": "• TechCrunch：Anthropic 內部有數以萬計 AI agent 在運作，人類要追住它們的進度。\n↳ 多 agent 協作已是他們的內部常態；值得留意的是他們如何管邊界與成本。\n🔗 https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/\n• Sam Altman 提議設立聯邦 AI 安全機構，稱「模型在某些重要方面已比人聰明」。\n↳ 政策風險上升是模型能力封頂與合規成本的長期變數，短期不影響你的額度與價格。\n🔗 https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/\n• Cloudflare：12 月 AI 攻擊相關的事故應變來電急升 3,000%；Palo Alto Networks 收購 Terra Security 補這個洞。\n↳ AI 工具跑得快也擴大攻擊面；用 agent 跑 shell／瀏覽器時權限要收窄。\n🔗 https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
   {
    "h": "日本視角",
-   "b": "• 外資今年淨買日股逾 8 兆日圓（約 494 億美元），增 50%，13 年新高；資金由 AI 股擴至任天堂等非 AI 股\n↳ 資金在 AI 之外找日本價值股，是「AI 交易擁擠」的訊號。\n🔗 https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai"
+   "b": "• ITmedia 拆解 Claude API 的「計費陷阱」：單價一樣，帳單可以差 4 倍。\n↳ 你跑批量用 API key，值得照原文核對一次計費明細——這類差異不會出現在單價表。\n🔗 https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/"
   },
   {
    "h": "興趣",
-   "b": "• Tesla Model Y 11 月重奪歐洲單月銷冠，按年增 132% — https://www.youtube.com/watch?v=aPl5B7xepJk\n• 想在神戶買房養老？山坡住宅區實景 — https://www.youtube.com/watch?v=NSE4_6P_xY8"
+   "b": "• 大魚聊電動：首輛私人擁有的 Cybercab（Tesla 無人自駕的士）送達 Austin 車主，售價 29,990 美元。\n🔗 https://www.youtube.com/watch?v=7ceoG7JCD2M\n• 小金的日本生活：日本人工作繁忙，為何大白天就開始喝酒。\n🔗 https://www.youtube.com/watch?v=f5IpnXAUoNI"
   },
   {
    "h": "今日值得睇",
-   "b": "• ITmedia：Claude Code 開發者公開自己現時 12 個用法，直言「一年前與現在差很遠」 — https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/"
+   "b": "• PIVOT【美國新半導體管制對日本的影響】：先進晶片管制五法案合併通過、Nvidia 疑雲、同盟國域外適用風險，日本企業三成營收受衝擊。\n↳ 與今日特朗普預告簽管制同一條線，看完會明白 1 月 1 日期限為何是 NQ 的波動來源。\n🔗 https://www.youtube.com/watch?v=Iux9zJ7YOjg"
   }
  ],
- "concept": "小鎮的做市商貼出告示：借一百塊，一年後還一百一十二塊七。追價散戶罵他黑心。他帶眾人到肉檔：去年一斤肉十塊，今年十一塊；你們借我一百，明年要買回同樣多的肉，一百一十才打和，多出的二點七才是我真正賺的。金店老闆聽見，看了看櫃裡的金條——金條放一年，還是那條金。\n點名：實質利率——扣掉物價升幅後的真實回報（今日美國 5 年期 TIPS 中標 2.712%，2008 年以來最高）。持有黃金沒有利息，實質利率越高，黃金的機會成本越大，金價長線受壓。\n比喻失效處：物價預期不像街市一斤肉那樣能量度，金價還受避險、央行買金與美元影響——今日金價照升 0.23%。"
+ "concept": "鎮上有個做市商，專門收購「未來的錢」：農夫拿三年後才結果的果園契約來，他即刻付現金，價錢按當時借錢的利息打折。利息三厘時，三年後值一百元的契約他出九十一元；後來央行官員把基準利息提到五厘，同一張契約他只肯出八十六元。追價散戶見報價一夜低了一截，以為果園出事，爭相賣出，止蝕盤被掃光，跌得比契約本身更狠。其實果園一棵樹都沒少，收成期也沒改，變的只是把未來的錢換成今天的錢要付的代價。\n\n這就是「折現率」——今日核心 PCE 3.4%、10 年美債利率 5.028%，未來盈利換成今天的價值要打更大折扣，高估值股因而受壓。\n這個比喻失效之處：真實市場還有情緒與資金流（今日 AI 股照樣反彈），而且盈利在遠期還是近期的公司，受影響差很遠。"
 }
