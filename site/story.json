@@ -1,0 +1,106 @@
+{
+ "posts": [
+  {
+   "date": "2026-12-27",
+   "at": "19:31",
+   "q": "壞消息說出口了，納指為什麼仍然收高？",
+   "news": "特朗普說會簽署晶片出口管制法案，最先進的 AI 晶片繼續不准賣去中國，而且寫進法律。",
+   "story": [
+    "裁縫街最好的絲綢，早就不准賣到河對岸。星期日和星期一，鎮上兩個議會先後投票，全部贊成：這條禁令要刻上石碑，往後一年半都不能鬆。",
+    "星期二，鎮長說還在考慮，又說這條規矩會令絲綢舖跌價。街上的絲綢當天就便宜了一截。到了星期三，又貴回去一大截。",
+    "星期四收舖前，價錢本來已經在回落。這時鎮長開口：「麻煩很多，但我會簽。」價錢再低了一點點。",
+    "不久就到收舖時間。一看價牌，絲綢仍然比昨天貴一點。外地人抓著頭問：「不是壞消息嗎？」"
+   ],
+   "ask": "先自己想一想：鎮長開口之前，街上的人已經知道了什麼？",
+   "lesson": "surprise",
+   "why": "這一堂用鎮長派紅包的故事，講清楚「預期差」：價格比較的是結果和大家事先猜的差多少。",
+   "market": [
+    {
+     "n": "納指 100",
+     "v": "28,003.5",
+     "c": "升 0.5%",
+     "d": "2026-12-24",
+     "u": 1
+    },
+    {
+     "n": "美國 10 年利率",
+     "v": "5.04%",
+     "c": "變幅未對上",
+     "d": "2026-12-24",
+     "u": 0
+    }
+   ],
+   "miss": [],
+   "events": [
+    {
+     "when": "12 月 20 至 21 日",
+     "text": "參議院和眾議院先後通過法案，沒有一票反對。最先進的晶片本來已經禁售，法案把禁令寫進法律，最少維持 18 個月。"
+    },
+    {
+     "when": "12 月 22 日",
+     "text": "特朗普說仍在看，並警告法案可能令晶片股大跌。同日，評級公司標普調低英偉達的評級。當天英偉達跌 4.6%，納指 100 跌 1.3%。"
+    },
+    {
+     "when": "12 月 23 日",
+     "text": "英偉達升 4.4%，納指 100 升 1.2%，收回了大部分跌幅。"
+    },
+    {
+     "when": "12 月 24 日",
+     "text": "他說會簽，報道在收市前不久傳出。納指期貨在消息前已經回落，快訊之後再跌約 0.2%。全日計，納指 100 仍升 0.5%，英偉達升 0.7%。"
+    }
+   ],
+   "sure": [],
+   "guess": [
+    {
+     "text": "一種解釋是「已反映」：法案三天前已經全票通過，很多人早就當它會成事，所以真的說出口時，剩下的意外不多。"
+    },
+    {
+     "text": "也可能是別的原因：前一天美中剛同意把貿易休戰延長半年，假期前又只有半天市，成交少。而且消息來得很晚，市場未有多少時間反應。單看這一天，分不出哪個原因最重要。"
+    }
+   ],
+   "links": [
+    {
+     "to": "英偉達",
+     "text": "最先進的晶片繼續不准賣去中國，較舊的 H200 仍可申請，但要先通知國會。"
+    },
+    {
+     "to": "日本和荷蘭",
+     "text": "法案也要求造晶片設備的盟友跟從，東京電子和 ASML 可能受影響。兩國官員都公開批評過。"
+    },
+    {
+     "to": "稀土",
+     "text": "投資網站 investingLive 提到，中國據報正考慮限制更多稀土出口，作為可能的反制。"
+    }
+   ],
+   "next": "查到的報道到 12 月 26 日為止，都只說他「會簽」，沒有見到已簽署的消息。限期有報道說是 1 月 1 日，也有說是 1 月 2 日。中國說過會反制，但未公布做法。",
+   "src": [
+    [
+     "investingLive",
+     "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
+    ],
+    [
+     "半島電視台",
+     "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    ],
+    [
+     "Newsweek（Yahoo）",
+     "https://www.yahoo.com/news/politics/articles/trump-sign-chip-export-controls-182450242.html"
+    ],
+    [
+     "Chip Dispatch",
+     "https://chipdispatch.com/articles/trump-commits-to-signing-chip-export-bill-that-congress-passed-unanimously"
+    ],
+    [
+     "FinanceFeeds（Yahoo）",
+     "https://finance.yahoo.com/economy/policy/articles/trump-warns-china-chip-curbs-085123049.html"
+    ]
+   ],
+   "thread": {
+    "id": "2026-12-24-chip-export",
+    "name": "晶片出口管制法案",
+    "find": "Export Controls Modernization Act Trump signed China response Nvidia"
+   },
+   "prev": null
+  }
+ ]
+}
