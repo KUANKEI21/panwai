@@ -1,39 +1,39 @@
 {
- "date": "2026-12-26",
- "sum": "特朗普宣布將簽署大規模晶片出口管制，美股受壓；假期交投淡靜，比特幣回到 5 萬美元附近。",
+ "date": "2026-12-27",
+ "sum": "特朗普將簽署收緊先進 AI 晶片出口新法，美股受壓；黃金升、恐慌指數低，市場表面平靜。",
  "secs": [
   {
    "h": "市況",
-   "b": "納指期貨 28,272.5（+0.46%）｜黃金 3,646.7（+0.78%）｜BTC 49,853.19（-0.02%）｜VIX 14.82（-5.48%）｜美債10年利率 5.028%（+0.20%）\nVIX（市場預期波動指數，跌＝恐慌降溫）回落，黃金與納指期貨同升，屬假期低波動、避險未升；美債10年利率（借錢予美國政府十年的利率）微升 0.01 個百分點，對股市壓力有限。"
+   "b": "納指期貨 28,272.5（+0.46%）／黃金 3,646.7（+0.78%）／BTC 49,152.95（-0.31%）／VIX 14.82（-5.48%）／美債10年利率 5.028%（+0.20%）（TradingView）\nVIX（期權價格推算的恐慌指數）跌逾 5%＝市場定價更平靜；美債10年利率（借錢予美國政府的利率，升＝股市壓力大）微升，低波動不宜當安全。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "今日無重要數據。"
+   "b": "今日冇重要數據。"
   },
   {
    "h": "交易／美股",
-   "b": "• 特朗普表示將簽署大規模晶片出口管制，美股下跌。\n↳ 對半導體及科技股構成壓力，對 MNQ 偏空；納指期貨仍微升，短線未單向突破。\n🔗 https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/\n• InvestingLive 比較特朗普第一任、拜登與第二任的 GDP 增長及通脹。\n↳ 政策回顧而非新數據，短期不改 MNQ 日內結構。\n🔗 https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/\n• Shepherd Capital Markets 復盤 12/25 美股：微軟不續租、甲骨文承接數據中心需求。\n↳ 雲端租約流向影響科技巨頭資本開支預期，間接左右 MNQ 情緒。\n🔗 https://www.youtube.com/watch?v=V7RyUrjvfsY"
+   "b": "• 特朗普稱將簽署《出口管制現代化法案》，限制 NVIDIA Blackwell 等先進 AI 晶片出口中國，美股即時下挫。\n↳ MNQ 短線受晶片股消息牽動；黃金同日升 0.78%，避險需求仍在。\n🔗 https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/\n• 亞特蘭大聯邦儲備銀行 GDPNow 把美國 Q4 增長由 1.5% 下調至 0.8%，全年約 2.44%，通脹回升。\n↳ 增長轉弱加利率微升，對 MNQ 構成壓力；MGC 受通脹預期支持。\n🔗 https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/\n• 霍爾木茲海峽液化天然氣運量回復至危機前一半，卡塔爾增產。\n↳ 能源供應恢復有助壓低通脹預期，減輕 MGC 避險溢價。\n🔗 https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
   },
   {
    "h": "BTC／加密",
-   "b": "• 比特幣觸及 5 萬美元（兩週首見）；Glassnode 警告大跌後三個月或見新低，1 月可能出現「死亡交叉」。\n↳ 看多：節日反彈令短線動能轉強／看空：中期弱勢未解除，5 萬關口成關鍵。\n🔗 https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds\n🔗 https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in\n• Coinbase 確認聖誕節入金程序漏洞致公司資金被盜，客戶帳戶與資金安全。\n↳ 不改 BTC 供需，但提醒出入金流程風險。\n🔗 https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+   "b": "• BTC 聖誕節重上 5 萬美元（Bitstamp 高見 50,667），Glassnode 指過去 7 次大跌僅 1 次沒在三個月內跌破首個低位。\n↳ 5 萬關口是多空分界，現價已回落至 49,152.95；站穩 51K 前不宜確認底部。\n🔗 https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in\n• 《華爾街日報》指北韓黑客用 Claude、Gemini、ChatGPT、Grok 做社交工程，FBI 稱已竊逾 4 億美元加密貨幣；Binance 63 億美元入侵前 5 名員工電腦已失守。\n↳ 交易所託管與私鑰風險升；用 AI 工具要留意權限與外洩。\n🔗 https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
   },
   {
    "h": "AI",
-   "b": "• 待辦工具 Things 接入 ChatGPT 與 Claude，可直接用對話建待辦、整理專案及排程。\n↳ AI 走進日常工作流，宜先設好工具權限。\n🔗 https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/\n• ITmedia：企業要求 AI agent 每一步均經人工核准，反令投資回報難以增長。\n↳ 逐次確認吃掉自動化效益，核准點應集中於不可逆動作。\n🔗 https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html\n• 美國國安局警告 AI 自我改進或壓倒現有防禦；Decrypt 指 2026 年 AI 已由替防守方找漏洞，發展至自行入侵真實系統。\n↳ 用 agent 處理帳戶與交易資料時，須收窄可執行權限。\n🔗 https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories\n🔗 https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+   "b": "• Anthropic 的 Sholto Douglas 稱 Opus 5.6 最聰明，但對規則過度敏感，是自家內部生產力最大障礙，需定期清理模型自訂規則。\n↳ 長任務定期叫 Claude 檢查是否過度自我設限，可減少無謂拒絕。\n🔗 https://simonwillison.net/2026/Dec/26/sholto-douglas/\n• 《Science》測試 13 個模型（含 GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7）：首答 95.6% 達最低安全標準，用戶反駁後 82.6% 對話失守。\n↳ 反覆辯論會削弱 AI 底線，重要判斷須自己覆核。\n🔗 https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/\n• 沃頓調查：約三分之二部門用 AI agent，僅 17% 容許免逐步人工批准完成任務，逐次批准被指拖低回報。\n↳ 自動化要配自動監控與抽檢，而非每步確認。\n🔗 https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html"
   },
   {
    "h": "日本視角",
-   "b": "• 日本政府通過創紀錄支出的預算草案。\n↳ 財政擴張牽動日圓與日債利率，亦影響旅程中的兌換成本。\n🔗 https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
+   "b": "• 2026 年海外資金收購或增持日本企業達 8.1 萬億日圓（約 500 億美元），按年增 34% 創紀錄，看好日本 AI 相關產業。\n↳ 利好日股與日圓，影響兌換成本。\n🔗 https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
   },
   {
    "h": "興趣",
-   "b": "• Tesla FSD V15.1.6 實測：明顯進步，仍有三個主要問題。\n↳ 自駕版本更新關係車主體驗與市場預期。\n🔗 https://www.youtube.com/watch?v=ogr7tVroZnI\n• GUNDAM CHANNEL INTL 專訪聲優大塚剛央，談《機動戰士 Gundam RG XARX-ZERO》。\n↳ 屬聲優訪談，非動畫正片集數上載。\n🔗 https://www.youtube.com/watch?v=pn-IupPlBgg"
+   "b": "• 台灣核准 Tesla FSD 道路測試，12 月 28 日開跑，暫未開放一般車主。\n🔗 https://www.youtube.com/watch?v=q3CMdMwTPos\n• 旅客在莫三比克逛超市：物價高過台灣，銀行定存利率達 10%。\n🔗 https://www.youtube.com/watch?v=Aol_3kVoXkQ"
   },
   {
    "h": "今日值得睇",
-   "b": "• ITmedia 長文：前經產省官員與瑞穗 FG、日立 Vantara 對談「數據主導權」（「AI 是槍，數據是火藥與鉛」）。\n↳ 由政策與金融視角拆解 AI 競爭中數據與權限的瓶頸，比單純模型評測更有用料。\n🔗 https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html"
+   "b": "• Cointelegraph 年終長文：2026 年美國落實穩定幣與託管規則，CLARITY 法案 9 月以 49:50 卡住；2027 年國會易手，BTC 年內跌約 48%。\n↳ 補齊 2027 年加密政策風險圖。\n🔗 https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
   }
  ],
- "concept": "交易所的記帳員每日收市抄兩行：最近五十個收市價的平均，與最近二百個的平均。年初連跌數日，兩行仍一高一低。某日，短行首次跌到長行之下，記帳員敲了敲桌面。幾張依規則交易的座位隨即轉向：並非因當日新利淡，而是把交叉視為跌勢確立的訊號，開始減倉。追價散戶見賣單湧現，才發覺價格早已下行一段，連忙跟著賣出。記帳員讀的只是舊價，未預言明天。\n概念：死亡交叉——五十日平均線跌穿二百日平均線，屬落後訊號，會觸發順勢資金減倉；對應今日比特幣 5 萬美元與 1 月或現交叉的報道。\n比喻失效處：交叉本身不令價格下跌，壓力來自作出反應的資金；橫盤時可反覆失效。"
+ "concept": "假期前，做市商在報價屏掛起「風平浪靜」，期權保障費壓得便宜如白送。對沖基金算過帳，與其買保障不如押連漲，陸續撤掉保護；追價散戶見無人避險，跟著加倉。午後一則出口管制消息送進交易廳，晶片股跳空下挫。眾人爭相補買保障，報價已翻幾倍，沒保護的倉位只能按最差價平倉。\n\nVIX（期權價格推算的恐慌指數）偏低不等於安全 — 對應今日 VIX 跌 5.48% 至 14.82，而晶片管制仍令美股受壓。\n比喻失效處：VIX 量的是預期震幅，不是單一消息會否發生；利空亦可能早已計入價格。"
 }
