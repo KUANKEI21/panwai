@@ -4,7 +4,7 @@
    "date": "2026-12-27",
    "at": "19:31",
    "q": "壞消息說出口了，納指為什麼仍然收高？",
-   "news": "特朗普說會簽署晶片出口管制法案，最先進的 AI 晶片繼續不准賣去中國，而且寫進法律。",
+   "news": "12 月 24 日，特朗普說會簽署晶片出口管制法案。最先進的 AI 晶片本來已經不准賣去中國，法案把這條禁令寫進法律。",
    "story": [
     "裁縫街最好的絲綢，早就不准賣到河對岸。星期日和星期一，鎮上兩個議會先後投票，全部贊成：這條禁令要刻上石碑，往後一年半都不能鬆。",
     "星期二，鎮長說還在考慮，又說這條規矩會令絲綢舖跌價。街上的絲綢當天就便宜了一截。到了星期三，又貴回去一大截。",
@@ -72,7 +72,7 @@
      "text": "投資網站 investingLive 提到，中國據報正考慮限制更多稀土出口，作為可能的反制。"
     }
    ],
-   "next": "查到的報道到 12 月 26 日為止，都只說他「會簽」，沒有見到已簽署的消息。限期有報道說是 1 月 1 日，也有說是 1 月 2 日。中國說過會反制，但未公布做法。",
+   "next": "法案會不會如期在 1 月 1 日成為法律。之後各條規矩也不是同一天開始：遙距使用晶片的規定要在 60 日內訂好，美國造晶片設備的新管制是 150 日內。另外要看中國怎樣反制。特朗普說中國已收回買美國農產品的承諾，報道刊出時，中國駐美使館未有回應。",
    "src": [
     [
      "investingLive",
@@ -93,6 +93,22 @@
     [
      "FinanceFeeds（Yahoo）",
      "https://finance.yahoo.com/economy/policy/articles/trump-warns-china-chip-curbs-085123049.html"
+    ],
+    [
+     "路透社（Yahoo）",
+     "https://www.yahoo.com/news/articles/trump-says-let-export-control-213945775.html"
+    ],
+    [
+     "NBC",
+     "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    ],
+    [
+     "美聯社（PBS）",
+     "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+    ],
+    [
+     "Greenberg Traurig 律師事務所",
+     "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
     ]
    ],
    "thread": {
@@ -100,7 +116,12 @@
     "name": "晶片出口管制法案",
     "find": "Export Controls Modernization Act Trump signed China response Nvidia"
    },
-   "prev": null
+   "prev": null,
+   "fix": {
+    "at": "12 月 28 日",
+    "text": "特朗普在美國時間 12 月 27 日改口，說不簽，但也不否決。總統收到法案後 10 日內（不計星期日）不簽也不否決，而國會仍可接收否決，法案就會自動成為法律。國會 12 月 21 日已經送交法案，所以多間媒體說是 1 月 1 日。",
+    "what": "「一句」加上日期；「還在等什麼」換成最新情況；補上來源。其他內容講的是 12 月 24 日或之前的事，沒有改。"
+   }
   }
  ]
 }

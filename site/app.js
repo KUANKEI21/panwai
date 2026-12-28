@@ -43,6 +43,7 @@ today(at){if(!ST.posts?.length){location.replace('#course');return}const all=ST.
  el.innerHTML=`<article class="td"><div class="wrap nar"><p class="lb">${m(t.date)}${t===all[0]&&t.date!==day()?'的一篇。今天的還沒有出':''}</p>
  <dl class="td-m4">${t.market.map(r=>`<div><dt>${esc(r.n)}</dt><dd>${esc(r.v)}</dd><dd class="${r.u>0?'升':r.u<0?'跌':''}">${esc(r.c)}</dd></div>`).join('')}</dl><p class="mu td-t">${m(t.market[0].d)}收市價${t.market.some(r=>r.d!==t.market[0].d)?`，${t.market.filter(r=>r.d!==t.market[0].d).map(r=>esc(r.n)+'是 '+m(r.d)).join('、')}`:''}，兩個來源對過。${t.miss?.length?`${t.miss.map(esc).join('、')}今天對不上，沒有放。`:''}</p>
  <div class="td-v">${roomPic(l.id,l.p)}</div><h1>${ph(t.q)}</h1><p class="td-n">${esc(t.news)}</p>
+ ${t.fix?`<p class="td-p"><b>更新，${esc(t.fix.at)}</b>${esc(t.fix.text)}<span>改了什麼：${esc(t.fix.what)}</span></p>`:''}
  ${t.prev?`<p class="td-p"><b>上回，${m(t.prev.date)}</b><a href="#today/${t.prev.date}">${esc(t.prev.q)}</a><span>當時還在等：${esc(t.prev.next)}</span></p>`:''}
  ${t.quiet?'':`<div class="fable">${P(t.story)}</div><p class="ask">${esc(t.ask)}</p>
  <details class="ans td-a"><summary>想過之後，看真實的事</summary><h2>發生了什麼</h2><dl class="td-f">${li(t.events,'when')}</dl><h2>為什麼會這樣</h2>${t.sure.length?`<h3>有直接證據</h3>${P(t.sure.map(x=>x.text))}`:''}<h3>可能的解釋，未證實</h3>${P(t.guess.map(x=>x.text))}<h2>牽連到什麼</h2><dl class="td-f">${li(t.links,'to')}</dl><h2>還在等什麼</h2><p>${esc(t.next)}</p><p class="mu src">來源：${t.src.map(r=>`<a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join('、')}。這裡只解釋已經發生的事，不是買賣訊號。</p></details>`}
