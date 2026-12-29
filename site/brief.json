@@ -1,43 +1,39 @@
 {
- "date": "2026-12-28",
- "sum": "美股期貨、黃金與比特幣小幅回落，VIX（市場恐慌指數）降逾 5%；焦點轉向 2027 年的強美元、利率與 AI 風險。",
+ "date": "2026-12-29",
+ "sum": "美國空襲古巴並預告可能再有行動，風險資產受壓；天然氣卻因暖冬與供應過剩預期急跌。",
  "secs": [
   {
    "h": "市況",
-   "b": "納指期貨 28118（-0.55%）／黃金 3633.6（-0.36%）／BTC 49143.21（-0.20%）／VIX 14.82（-5.48%）／美債10年利率 4.999%（-0.58%）\n美債10年利率（借錢給美國政府的 10 年期利率，升＝股市壓力大）微降，VIX 回落＝下跌保護變便宜；各項波幅不大，未見恐慌拋售。"
+   "b": "納指期貨 28,199.25（+0.05%）｜黃金 3,617.10（+0.39%）｜BTC 48,876.77（-0.17%）｜VIX 15.43（+4.12%）｜美債10年利率 5.028%（+0.04%）\n（CNBC 報價失敗，改用 TradingView 同期即時報價。）VIX（預期波動指數，升＝更緊張）升、美債10年利率（借錢予美國政府十年的利率，升＝股市壓力大）微升；金價升反映避險買盤。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "今日沒有重要數據（今明兩日均無高／中影響事件）。"
+   "b": "今日無重要數據。"
   },
   {
    "h": "交易／美股",
-   "b": "• Nikkei Asia：強美元、利率上升與 AI 疑慮，將主導 2027 年亞洲市場。\n↳ 美元與美債利率偏強通常壓抑科技股估值，也限制黃金升幅。\n🔗 https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027\n\n• InvestingLive：日本 11 月工廠產出僅增 0.2%，低於預期，零售同步放緩。\n↳ 日本內需轉弱傾向令日圓受壓、美元易強，間接影響美債利率與金價。\n🔗 https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/\n\n• TechCrunch：特朗普致訊共和黨議員，警告晶片出口管制法案會令台灣遭攻擊「無可避免」。\n↳ 半導體供應鏈地緣風險升，納指晶片股易波動；避險升溫時黃金可獲支持。\n🔗 https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+   "b": "• 特朗普下令空襲古巴，並稱「可能再有打擊」；天然氣因暖冬展望及古巴航運混亂引發供應過剩憂慮而急跌\n↳ 看多：分析指目前屬頭條風險多過宏觀風險／看空：更多打擊或令風險資產續壓；MNQ 短線波動加大\n🔗 https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/ ｜ https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories\n\n• 美股週一下跌，晶片股憂慮壓抑年尾「聖誕老人升勢」\n↳ 科技權重回調直接拖累納指，留意晶片與出口管制消息\n🔗 https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/\n\n• 達拉斯聯邦儲備銀行（美國地方聯儲）12 月製造業指數 -1.9（前值 +6.8）；先進商品貿易逆差 1,627 億美元，大過預期 1,472 億\n↳ 均指向美國經濟動能轉弱，股市偏淡、黃金偏支持\n🔗 https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/ ｜ https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
   },
   {
    "h": "BTC／加密",
-   "b": "• TechCrunch：北韓加密駭客疑用 AI 與社交工程，涉及今秋 63 億美元入侵案，Binance 曾暫停提款數日。\n↳ 交易所安全疑慮壓抑資金進場意願，短線對 BTC 情緒偏負面。\n🔗 https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   "b": "• 比特幣一度跌破 48,000 美元；現貨比特幣 ETF（直接持有比特幣、在交易所買賣的基金）面臨首個年度淨流出，黃金或錄 2013 年來最差年度\n↳ 風險偏好轉弱加上資金流出，BTC 缺乏承接；MGC 勿只當避險必升\n🔗 https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below ｜ https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\n\n• Mt. Gox 相關錢包轉移約 34,358 枚比特幣（約 16.6 億美元）至新地址，幾乎清空存量\n↳ 籌碼易手，若流向交易所會增拋壓；地址未標註，未證實售出\n🔗 https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
   },
   {
    "h": "AI",
-   "b": "• ITmedia：Claude Enterprise 的模型設定將於 1 月 5 日自動變更，企業資訊部門須事先確認。\n↳ 依賴固定模型行為的工作流程，宜在 1 月 5 日前核對設定。\n🔗 https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/\n\n• TechCrunch／ITmedia：Google 為 Gemini 加裝防護，限制模型用於削弱加密技術與破解密碼。\n↳ 模型能力被主動收緊，用 AI 處理加密或資安任務時需留意限制。\n🔗 https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\n🔗 https://www.itmedia.co.jp/news/article/2612/28/2000004449/\n\n• Nikkei Asia：DeepSeek 與 Moonshot AI 採用華為晶片，減少對 Nvidia 依賴。\n↳ 中國模型算力轉向國產，中期影響晶片股與模型價格競爭。\n🔗 https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+   "b": "• Claude Desktop 被發現可統計按鍵與滑鼠動作、檢查防毒程式；Anthropic 稱是已關閉的測試\n↳ 桌面 AI 權限邊界值得留意，敏感資料宜與交易環境分開\n🔗 https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic ｜ https://github.com/LayoutXML/Umber-Finch-check\n\n• AI 尚未引發大規模失業，但擠壓初級程序員，並令資安修補需求上升\n↳ coding agent 省人力，審查與修漏工作反而增加\n🔗 https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/\n\n• Google 為 Gemini 加設防護，阻止協助破解加密，保留資安教學用途\n↳ 模型限制落到具體用途，選工具須一併看制約\n🔗 https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
   },
   {
    "h": "日本視角",
-   "b": "• ITmedia：富士通 Copilot 利用率逾九成，報導指系統整合商模式面臨衰退。\n↳ 日本企業辦公 AI 進入常態使用，對日圓沒有直接影響。\n🔗 https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
+   "b": "• 日本 1,300 間企業調查：中小企業用 AI agent 的障礙不是「怎樣用」，而是「能使用的人太少」\n↳ 落地卡在推廣與培訓，而非功能\n🔗 https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
   },
   {
    "h": "興趣",
-   "b": "• [英] Dr. Know-it-all Knows it 實測 Tesla FSD V15.2 新功能，並嘗試把它逼到失效：https://www.youtube.com/watch?v=JX_DuFvmv9w"
+   "b": "• 神戶超市元旦前大採購，並介紹新建一戶建住宅區\n🔗 https://www.youtube.com/watch?v=0HRGE88I-r0\n• 特斯拉 FSD（自動駕駛輔助系統）v15.2 擴大推送；實測 107 次停車後在鐵路道口卡 9 分鐘，馬斯克稱正在修復\n🔗 https://www.youtube.com/watch?v=AkXhTIUUErA"
   },
   {
    "h": "今日值得睇",
-   "b": "• [英] Brooks Trading Course 每週拆解比特幣關鍵價位與突破成敗，適合開盤前對照結構：https://www.youtube.com/watch?v=Xb5vsAS2qXo"
-  },
-  {
-   "h": "波動率指數（VIX）",
-   "b": "量度買下跌保護的代價，並非已發生的跌幅；對應今日 VIX 跌 5.48% 而納指期貨跌 0.55%，反映避險降溫，不等於風險消失。\n比喻失效之處：真實指數由選擇權價格推算、反映未來預期，不能直接當作納指當日跌勢的溫度計。"
+   "b": "• David Lin 專訪 Jim Bianco 談 2027 年最大市場輪動；宏觀視角有助判斷年尾持倉\n🔗 https://www.youtube.com/watch?v=5tSi1Hbm39s"
   }
  ],
- "concept": "港口小鎮每年夏天都有風暴。老做市商在碼頭賣風暴保險：船東怕貨船翻沉，先付保費，他才替損失兜底。這年海面平靜，船東一個個退保，連最惶恐的散戶也不再買保障。沒人要求兜底，做市商只好把下一季保費牌價一降再降。鎮民便說風暴已消失；其實海面從未轉變，只是沒人再願意為它可能到來付錢。"
+ "concept": "古巴傳來炮聲那早，追價散戶衝進天然氣交易台，以為開戰必定缺氣，喊著要買。做市商卻把報價往下調：暖冬令用氣的人減少，墨西哥灣的氣原本要經古巴外海運走，航線一亂反而運不出去，全堆在岸上。止蝕盤見價跌，急急平掉多單，再壓低一截。散戶愣住：明明開戰，為何下跌？做市商指著庫存表說：我報的不是炮聲，是下個月運得到多少氣、有多少人要用。\n\n這叫「供應過剩預期壓過地緣頭條」（定價看實際供需，不看新聞標題）：對應今日天然氣在古巴空襲後仍急跌。\n比喻失效之處：若航線真被切斷、供應實質中斷，預期逆轉，戰爭頭條便會成為真正的定價因素。"
 }
