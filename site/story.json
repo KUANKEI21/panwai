@@ -1,6 +1,125 @@
 {
  "posts": [
   {
+   "q": "油價跌了，長期利息為什麼還往上走？",
+   "news": "美國時間 12 月 29 日，油價連跌第四天，美國政府借十年錢的利息卻升到大約 5.07%。",
+   "story": [
+    "街尾有間麵包店。老闆想借一筆長錢，換個新烤爐。管錢的公會早就加過利息，還說以後可能再加。",
+    "借長錢的價，起初還鬆了一下。後來卻一天一天往上爬。",
+    "這天，燒爐的油便宜了。老闆心想，利息也該回落了吧。錢莊掛出的新價，卻又高了一點。本來想入股他店的人，出價也低了。",
+    "有人說，大家怕東西變貴。有人說，鎮公所借錢也不便宜。還有人說，大家在猜公會下一步。老闆站在門口想：油都便宜了，借錢為什麼還是貴？"
+   ],
+   "ask": "油價跌了，借錢的利息就一定跟着跌嗎？",
+   "events": [
+    {
+     "when": "12 月 15 日",
+     "text": "美國政府借十年錢的利息在 4.84% 附近。之後往上走。到 12 月 29 日，已經連升第九天。當天最高碰過 5.10%，後來回到 5.07%。"
+    },
+    {
+     "when": "12 月 28 日",
+     "text": "亞洲先收市。南韓 KOSPI 指數跌 2.05%，恒生指數跌 1.38%。之後美股收市，納指 100 跌 0.28%。"
+    },
+    {
+     "when": "12 月 29 日",
+     "text": "亞洲反彈。台灣加權指數升 2.39%，KOSPI 升 1.93%，日經 225 升 1.35%，恒指升 0.50%。亞洲收市比美股早，所以這不是對美股當天下跌的反應。"
+    },
+    {
+     "when": "12 月 29 日（美國時間）",
+     "text": "美股連跌第二天。標普 500 跌 0.34%，納指 100 跌 0.60%，費城半導體指數跌 1.94%。到這天收市，還沒有彈回來。"
+    }
+   ],
+   "sure": [],
+   "guess": [
+    {
+     "text": "財經網站 investingLive 在 12 月 29 日說，油價跌了，長期利息還升，值得留意。它指債市仍受幾件事拖累：擔心物價、美國政府借債的成本，還有聯儲局接下來怎樣做。"
+    },
+    {
+     "text": "財經通訊 RiskReversal 認為，聯儲局想加息，大家早已知道，最近幾星期顯然還有別的東西變了。這句話沒有講明是什麼。加息也不是今天的新事。聯儲局在 12 月的會議已加過利息，還留下 2027 年再加的可能。"
+    },
+    {
+     "text": "股市方面，RiskReversal 說，美元升、利息升、人工智能的壞消息，一起令市場心情變差。其中一件是 Google 公開說，黑客偷走了它兩個 Gemini 模型的程式碼。investingLive 也說，晶片出口限制和中國會怎樣回應，是晶片股另一個心事。"
+    }
+   ],
+   "links": [
+    {
+     "to": "股市",
+     "text": "investingLive 解釋，利息高了，借錢就貴。公司將來賺的錢，放到今天看也沒那麼值錢。科技股特別受影響。"
+    },
+    {
+     "to": "黃金",
+     "text": "金價在 12 月 28 日已經跌了 1.20%，29 日再受壓。investingLive 說，利息高，會生息的東西更吸引。美元強，外國人買金也更貴。"
+    },
+    {
+     "to": "古巴",
+     "text": "白宮說，美軍 12 月 28 日按特朗普指示，打擊並摧毀了古巴的攻擊無人機和導彈項目。investingLive 在 29 日美股開市前說，市場沒有很大反應，但要留意事情會不會升級。"
+    },
+    {
+     "to": "晶片法案",
+     "text": "investingLive 說，特朗普表示會讓法案不經他簽字就成為法律，中國就揚言反制。說會讓它成為法律，和已經開始執行，是兩回事。"
+    }
+   ],
+   "next": "看美國時間 12 月 30 日下午 2 點公布的聯儲局會議紀錄。看它會不會讓市場覺得要加更多息，還是官員更擔心高利息傷到經濟。",
+   "lesson": "discount",
+   "why": "這一堂講為什麼東西沒變，價錢卻要標低，幫你看明白利息升時股票為什麼會受壓。",
+   "thread": {
+    "id": "2026-12-30-us-10y-yield",
+    "name": "美國長期利息重上 5 厘",
+    "find": "US 10-year Treasury yield above 5% Fed minutes inflation stocks"
+   },
+   "prev": null,
+   "src": [
+    [
+     "investingLive",
+     "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    ],
+    [
+     "investingLive",
+     "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/"
+    ],
+    [
+     "白宮",
+     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/"
+    ],
+    [
+     "riskreversal.substack.com",
+     "https://riskreversal.substack.com/p/s-and-p-death-cross-gemini-hack-dollar"
+    ],
+    [
+     "Yahoo 行情",
+     "https://finance.yahoo.com/markets/"
+    ]
+   ],
+   "date": "2026-12-30",
+   "at": "13:04",
+   "market": [
+    {
+     "n": "納指 100",
+     "v": "27,755.8",
+     "c": "跌 0.6%",
+     "d": "2026-12-29",
+     "u": -1
+    },
+    {
+     "n": "標普 500",
+     "v": "7,393.4",
+     "c": "跌 0.3%",
+     "d": "2026-12-29",
+     "u": -1
+    },
+    {
+     "n": "美國 10 年利率",
+     "v": "5.07%",
+     "c": "升 0.03 厘",
+     "d": "2026-12-29",
+     "u": 1
+    }
+   ],
+   "miss": [
+    "VIX 恐慌指數",
+    "比特幣"
+   ]
+  },
+  {
    "q": "總統不肯簽，法案為什麼照樣生效？",
    "news": "美國時間 12 月 27 日，特朗普說不簽晶片出口管制法案，但讓它在 1 月 1 日成為法律。",
    "story": [
