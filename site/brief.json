@@ -1,39 +1,39 @@
 {
- "date": "2026-12-29",
- "sum": "美國空襲古巴並預告可能再有行動，風險資產受壓；天然氣卻因暖冬與供應過剩預期急跌。",
+ "date": "2026-12-30",
+ "sum": "美債 10 年利率仍在 5% 以上，道指與標普 500 現 2025 年 4 月以來首次「死亡交叉」，明日凌晨美聯儲會議紀錄。",
  "secs": [
   {
    "h": "市況",
-   "b": "納指期貨 28,199.25（+0.05%）｜黃金 3,617.10（+0.39%）｜BTC 48,876.77（-0.17%）｜VIX 15.43（+4.12%）｜美債10年利率 5.028%（+0.04%）\n（CNBC 報價失敗，改用 TradingView 同期即時報價。）VIX（預期波動指數，升＝更緊張）升、美債10年利率（借錢予美國政府十年的利率，升＝股市壓力大）微升；金價升反映避險買盤。"
+   "b": "納指期貨 28028.75（+0.03%）／黃金 3559（-0.15%）／BTC 48025.01（-0.02%）／VIX 15.55（+0.78%）／美債 10 年利率 5.054%（-0.20%）\n美債 10 年利率（借錢予美國政府十年期的利率，升即股市壓力大）仍守 5%，VIX（恐慌指數）微升。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "今日無重要數據。"
+   "b": "12-31 04:00 JST｜FOMC 會議紀錄（美聯儲開會記錄）：看官員利率分歧；偏鷹（偏向高利率）對 MNQ、MGC 屬壓力。"
   },
   {
    "h": "交易／美股",
-   "b": "• 特朗普下令空襲古巴，並稱「可能再有打擊」；天然氣因暖冬展望及古巴航運混亂引發供應過剩憂慮而急跌\n↳ 看多：分析指目前屬頭條風險多過宏觀風險／看空：更多打擊或令風險資產續壓；MNQ 短線波動加大\n🔗 https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/ ｜ https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories\n\n• 美股週一下跌，晶片股憂慮壓抑年尾「聖誕老人升勢」\n↳ 科技權重回調直接拖累納指，留意晶片與出口管制消息\n🔗 https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/\n\n• 達拉斯聯邦儲備銀行（美國地方聯儲）12 月製造業指數 -1.9（前值 +6.8）；先進商品貿易逆差 1,627 億美元，大過預期 1,472 億\n↳ 均指向美國經濟動能轉弱，股市偏淡、黃金偏支持\n🔗 https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/ ｜ https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
+   "b": "• 道指與標普 500 出現首次「死亡交叉」（短期均線跌穿長期均線，屬落後訊號）。\n↳ 僅確認已跌，不宜單獨當新賣壓，焦點在 5% 利率。\n🔗 https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories\n• 12 月 29 日美股跌，10 年利率升穿 5%，黃金與比特幣同步重挫。\n↳ 高利率壓抑股市估值與不生息的黃金、比特幣，MNQ、MGC 短線承壓。\n🔗 https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/\n• 達拉斯聯儲 12 月製造業指數 -1.9，前值 +6.8（負值代表收縮）。\n↳ 工廠活動轉弱，既支持減息亦預示降溫，對 MNQ 屬波動來源。\n🔗 https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/"
   },
   {
    "h": "BTC／加密",
-   "b": "• 比特幣一度跌破 48,000 美元；現貨比特幣 ETF（直接持有比特幣、在交易所買賣的基金）面臨首個年度淨流出，黃金或錄 2013 年來最差年度\n↳ 風險偏好轉弱加上資金流出，BTC 缺乏承接；MGC 勿只當避險必升\n🔗 https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below ｜ https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\n\n• Mt. Gox 相關錢包轉移約 34,358 枚比特幣（約 16.6 億美元）至新地址，幾乎清空存量\n↳ 籌碼易手，若流向交易所會增拋壓；地址未標註，未證實售出\n🔗 https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
+   "b": "• BitOK 指聖誕節 Coinbase 入侵案醞釀 19 個月、涉至少 57 個帳戶，估計損失 8,700 萬美元。\n↳ 資安風險或壓抑 BTC 情緒；Coinbase 未公布實損。\n🔗 https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss\n• Strategy 增持 2,500 枚 BTC，但四週內花 11.7 億美元回購優先股，逾買幣十倍，每股持幣量降 5%。\n↳ 回購支出高於買幣，對 BTC 現貨買盤的支持減弱。\n🔗 https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
   },
   {
    "h": "AI",
-   "b": "• Claude Desktop 被發現可統計按鍵與滑鼠動作、檢查防毒程式；Anthropic 稱是已關閉的測試\n↳ 桌面 AI 權限邊界值得留意，敏感資料宜與交易環境分開\n🔗 https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic ｜ https://github.com/LayoutXML/Umber-Finch-check\n\n• AI 尚未引發大規模失業，但擠壓初級程序員，並令資安修補需求上升\n↳ coding agent 省人力，審查與修漏工作反而增加\n🔗 https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/\n\n• Google 為 Gemini 加設防護，阻止協助破解加密，保留資安教學用途\n↳ 模型限制落到具體用途，選工具須一併看制約\n🔗 https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   "b": "• Anthropic 披露 Claude Desktop 收集電腦資料細至是否裝防毒軟體，同類檢查亦涉手機，未說覆蓋多少部。\n↳ 用 Claude 處理敏感資料前宜先查私隱設定。\n🔗 https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too\n• 谷歌確認黑客經雲端測試環境盜取「Gemini 4」兩款模型代碼，FBI 介入調査。\n↳ 源碼外洩或加重監管與資安審查，短期未直接影響模型價格或額度。\n🔗 https://www.itmedia.co.jp/news/article/2612/30/2000004477/ ｜ https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model\n• TechCrunch 引述業界預測：2027 年 AI 使用更便宜，建制更昂貴。\n↳ 推理價格下行有利 agent 工作流，基建整合或令供應商更集中。\n🔗 https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
   },
   {
    "h": "日本視角",
-   "b": "• 日本 1,300 間企業調查：中小企業用 AI agent 的障礙不是「怎樣用」，而是「能使用的人太少」\n↳ 落地卡在推廣與培訓，而非功能\n🔗 https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+   "b": "• Nikkei Asia 調査：日本企業領袖對經濟增長樂觀度較三個月前上升。\n↳ 或支持日股與日圓，對 MNQ／MGC 屬間接影響。\n🔗 https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-3-months-ago-poll"
   },
   {
    "h": "興趣",
-   "b": "• 神戶超市元旦前大採購，並介紹新建一戶建住宅區\n🔗 https://www.youtube.com/watch?v=0HRGE88I-r0\n• 特斯拉 FSD（自動駕駛輔助系統）v15.2 擴大推送；實測 107 次停車後在鐵路道口卡 9 分鐘，馬斯克稱正在修復\n🔗 https://www.youtube.com/watch?v=AkXhTIUUErA"
+   "b": "• [英] Tesla 對 Optimus 低調，Figure 展示 400 部人形機械人。\n↳ 機械人競賽加速，關乎 AI 情緒。\n🔗 https://www.youtube.com/watch?v=OSM2ia-qWKE"
   },
   {
    "h": "今日值得睇",
-   "b": "• David Lin 專訪 Jim Bianco 談 2027 年最大市場輪動；宏觀視角有助判斷年尾持倉\n🔗 https://www.youtube.com/watch?v=5tSi1Hbm39s"
+   "b": "• The Economist：〈Will the stock market crash at last in 2027?〉——盈利增速難以持續，可對照今日「死亡交叉」。\n🔗 https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027"
   }
  ],
- "concept": "古巴傳來炮聲那早，追價散戶衝進天然氣交易台，以為開戰必定缺氣，喊著要買。做市商卻把報價往下調：暖冬令用氣的人減少，墨西哥灣的氣原本要經古巴外海運走，航線一亂反而運不出去，全堆在岸上。止蝕盤見價跌，急急平掉多單，再壓低一截。散戶愣住：明明開戰，為何下跌？做市商指著庫存表說：我報的不是炮聲，是下個月運得到多少氣、有多少人要用。\n\n這叫「供應過剩預期壓過地緣頭條」（定價看實際供需，不看新聞標題）：對應今日天然氣在古巴空襲後仍急跌。\n比喻失效之處：若航線真被切斷、供應實質中斷，預期逆轉，戰爭頭條便會成為真正的定價因素。"
+ "concept": "從前有位做市商，每日在帳簿記下最近二十筆成交均價，以及過去兩百日均值。某年冬天，一筆大單壓低報價，止蝕盤接連湧出，他只得一路降價接貨。待他終於畫線寫下「短期平均已跌破長期平均」，最先那批賣單早已出盡。身旁追價散戶這才驚覺，爭相跟賣，跌勢再延一段。\n概念：死亡交叉屬落後訊號，對應今日道指與標普 500 首次 death cross；它統計已發生的跌幅，不是下跌原因。\n失效之處：跌勢有時在交叉後才真正展開，不能一律當「已跌完」解讀。"
 }
