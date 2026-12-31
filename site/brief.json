@@ -1,39 +1,39 @@
 {
- "date": "2026-12-30",
- "sum": "美債 10 年利率仍在 5% 以上，道指與標普 500 現 2025 年 4 月以來首次「死亡交叉」，明日凌晨美聯儲會議紀錄。",
+ "date": "2026-12-31",
+ "sum": "美國聯邦儲備局（Fed，美國央行）紀錄確認官員普遍要再加息，美股連跌第三日；BTC 逆勢升穿 5.1 萬美元。",
  "secs": [
   {
    "h": "市況",
-   "b": "納指期貨 28028.75（+0.03%）／黃金 3559（-0.15%）／BTC 48025.01（-0.02%）／VIX 15.55（+0.78%）／美債 10 年利率 5.054%（-0.20%）\n美債 10 年利率（借錢予美國政府十年期的利率，升即股市壓力大）仍守 5%，VIX（恐慌指數）微升。"
+   "b": "（10:00 JST）\n納指期貨 27,811.25（−0.03%）｜黃金 3,525.8（−0.22%）｜BTC 51,472.01（+3.05%）｜VIX 16.82（+8.17%）｜美債10年利率 5.076%（+0.24%）\nVIX（恐慌指數）升逾 8%＝市場對加息仍緊張；利率企在 5% 以上壓住股票與黃金，BTC 則走出獨立反彈。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "12-31 04:00 JST｜FOMC 會議紀錄（美聯儲開會記錄）：看官員利率分歧；偏鷹（偏向高利率）對 MNQ、MGC 屬壓力。"
+   "b": "今日無重要數據（日本銀行假期；美國初請失業金屬低影響）。"
   },
   {
    "h": "交易／美股",
-   "b": "• 道指與標普 500 出現首次「死亡交叉」（短期均線跌穿長期均線，屬落後訊號）。\n↳ 僅確認已跌，不宜單獨當新賣壓，焦點在 5% 利率。\n🔗 https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories\n• 12 月 29 日美股跌，10 年利率升穿 5%，黃金與比特幣同步重挫。\n↳ 高利率壓抑股市估值與不生息的黃金、比特幣，MNQ、MGC 短線承壓。\n🔗 https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/\n• 達拉斯聯儲 12 月製造業指數 -1.9，前值 +6.8（負值代表收縮）。\n↳ 工廠活動轉弱，既支持減息亦預示降溫，對 MNQ 屬波動來源。\n🔗 https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/"
+   "b": "• Fed 12 月會議紀錄：幾乎所有官員認為要再加息，兩人曾主張一次加 50 基點（1 基點＝0.01%）；市場計 1 月再加 25 基點的機率為 85%。金價跌至五週低位，日圓在 162 附近，干預（央行入市買日圓）風險升。\n↳ 借錢成本升會壓低科技股估值，MNQ 偏受壓；強美元與高利率同壓 MGC。\n🔗 https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html ／ https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html\n\n• 美股連跌三日：標普 500 跌 0.84% 收 7,331.44、納指跌 0.83%，道指跌近 500 點；英偉達與 Meta 均跌逾 2%，標普出現「死亡交叉」（50 日均線跌破 200 日均線）。\n↳ 看多：Carson Group 稱經濟仍在增長、牛市未變／看空：LPL 指交叉後半年下跌比例 45%，高於平均 30%；短線 MNQ 波動或加大。\n🔗 https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html\n\n• 美債利率分歧：2 年期微跌至 4.845%、10 年期持平 5.064%、30 年期升至 5.479%；第四季價值股（盈利穩定、估值較低的公司）跑贏成長股（盈利主要來自未來預期的公司），10 月 9 日至今 11 個板塊有 10 個跑贏標普，唯獨科技落後。\n↳ 長債利率不跌，反映市場擔心的是通脹與加息，不只是油價；MNQ 偏弱的背景未退。\n🔗 https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html ／ https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html"
   },
   {
    "h": "BTC／加密",
-   "b": "• BitOK 指聖誕節 Coinbase 入侵案醞釀 19 個月、涉至少 57 個帳戶，估計損失 8,700 萬美元。\n↳ 資安風險或壓抑 BTC 情緒；Coinbase 未公布實損。\n🔗 https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss\n• Strategy 增持 2,500 枚 BTC，但四週內花 11.7 億美元回購優先股，逾買幣十倍，每股持幣量降 5%。\n↳ 回購支出高於買幣，對 BTC 現貨買盤的支持減弱。\n🔗 https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+   "b": "• Glassnode 指 BTC 在 5 萬美元附近賣壓偏弱，40,800 美元一帶約有 6,000 萬美元買單；但 12 月仍跌約 18%，或創 2021 年以來最差 12 月。\n↳ 反彈與美股不同步，但高利率未退，能否站穩 5 萬仍待確認。\n🔗 https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play"
   },
   {
    "h": "AI",
-   "b": "• Anthropic 披露 Claude Desktop 收集電腦資料細至是否裝防毒軟體，同類檢查亦涉手機，未說覆蓋多少部。\n↳ 用 Claude 處理敏感資料前宜先查私隱設定。\n🔗 https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too\n• 谷歌確認黑客經雲端測試環境盜取「Gemini 4」兩款模型代碼，FBI 介入調査。\n↳ 源碼外洩或加重監管與資安審查，短期未直接影響模型價格或額度。\n🔗 https://www.itmedia.co.jp/news/article/2612/30/2000004477/ ｜ https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model\n• TechCrunch 引述業界預測：2027 年 AI 使用更便宜，建制更昂貴。\n↳ 推理價格下行有利 agent 工作流，基建整合或令供應商更集中。\n🔗 https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+   "b": "• Alphabet 向美國證交會申報：聖誕假期有黑客利用員工憑證漏洞，取得 Gemini 4 Hydrogen 與 Carbon 兩款模型部分代碼；公司稱無證據顯示模型被竄改或客戶資料外洩，但未說明是否包括模型權重（決定模型行為的核心參數）。\n↳ 資安股 CrowdStrike、Palo Alto 等升 3%–4.5%，Alphabet 跌 1.6%；AI 模型安全成新風險，壓住科技情緒。\n🔗 https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html ／ https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html\n\n• Claude Opus 5.6（每百萬 token 輸入 4 美元、輸出 20 美元）與 Sonnet 5.6（2／10 美元）定價不變，Claude Code 已默認用 Opus 5.6；對比 Codex 所用 GPT-6.3 Astra（8／40 美元），輸出貴一倍。\n↳ 寫程式與跑代理的成本差距直接影響工具選擇，批量任務可優先用較低價模型。\n🔗 https://ulsa.ai/en/story/claude-code-s-opus-5-6-costs-half-of-gpt-6-3-astra-per-token-gsRvoGjVj4\n\n• OpenAI 把 Dots 代理（替用戶自主執行任務的 AI）在 ChatGPT Enterprise 預設開啟，2027 年 1 月 14 日起收費；Simon Willison 示範用 OpenAI Skydive 語音控制 Bambu Studio，說一句就建模並送出列印。\n↳ 代理由試用轉計費，要開始管額度；語音加建模的工作流已可落地。\n🔗 https://buttondown.com/Horizonscan/archive/ai-pulse-daily-brief-2026-12-30/ ／ https://simonwillison.net/2026/Dec/30/"
   },
   {
    "h": "日本視角",
-   "b": "• Nikkei Asia 調査：日本企業領袖對經濟增長樂觀度較三個月前上升。\n↳ 或支持日股與日圓，對 MNQ／MGC 屬間接影響。\n🔗 https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-3-months-ago-poll"
+   "b": "• Nikkei Asia 展望 2027：亞洲市場由強美元、持續加息與 AI 投資可持續性主導；日圓今年累跌逾 3.5%、仍在 162 附近，今明兩日日本市場休市。\n↳ 日圓弱加美息高，旅行兌換與 USD/JPY 都要留意官方突然入市。\n🔗 https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027 ／ https://www.cnbc.com/2026/12/30/dollar-price-today-federal-reserve-euro-yen.html"
   },
   {
    "h": "興趣",
-   "b": "• [英] Tesla 對 Optimus 低調，Figure 展示 400 部人形機械人。\n↳ 機械人競賽加速，關乎 AI 情緒。\n🔗 https://www.youtube.com/watch?v=OSM2ia-qWKE"
+   "b": "• [中] 大魚聊電動：美國國家公路交通安全管理局（NHTSA）把 Tesla 門把調查擴大至 370 萬輛，並示範緊急開門位置。\n🔗 https://www.youtube.com/watch?v=-9IQMzKTTN4\n• [日] コヤッキーチャンネル：最強占卜師團隊對 2027 年運勢的總整理。\n🔗 https://www.youtube.com/watch?v=UjwMnK7dico"
   },
   {
    "h": "今日值得睇",
-   "b": "• The Economist：〈Will the stock market crash at last in 2027?〉——盈利增速難以持續，可對照今日「死亡交叉」。\n🔗 https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027"
+   "b": "• David Lin 專訪 Steve Hanke（曾預言 9% 通脹）：2027 年通脹與利率警告，配合今日 Fed 紀錄睇最有脈絡。\n🔗 https://www.youtube.com/watch?v=9km3ZU86gbs"
   }
  ],
- "concept": "從前有位做市商，每日在帳簿記下最近二十筆成交均價，以及過去兩百日均值。某年冬天，一筆大單壓低報價，止蝕盤接連湧出，他只得一路降價接貨。待他終於畫線寫下「短期平均已跌破長期平均」，最先那批賣單早已出盡。身旁追價散戶這才驚覺，爭相跟賣，跌勢再延一段。\n概念：死亡交叉屬落後訊號，對應今日道指與標普 500 首次 death cross；它統計已發生的跌幅，不是下跌原因。\n失效之處：跌勢有時在交叉後才真正展開，不能一律當「已跌完」解讀。"
+ "concept": "從前，做市商在櫃台掛出一張「明年支付一百元」的票據，願意付九十八元，因為同樣借一年錢的代價只要兩元。那天央行官員宣布，明年仍要多次加息，借款一年要付五元。做市商立刻把報價降到九十五元：票據一個字也沒改，變的是「明年的錢」今天值多少。櫃台前那些主要靠明年賺錢的科技股，報價也跟著往下調，不是公司突然做差了。\n→ 概念：利率上升令遠期盈利的折現價值下降（估值壓縮）；對應今日 Fed 紀錄與納指連跌第三日。\n→ 比喻失效之處：股票不是一張固定票據，企業盈利、AI 資本開支與避險資金會同時變動，息升不必然即時下跌。"
 }
