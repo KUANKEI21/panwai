@@ -3,6 +3,7 @@ const $=(s,b=document)=>b.querySelector(s),$$=(s,b=document)=>[...b.querySelecto
 const PARTS=[...P1,...P2],ALL=PARTS.flatMap((p,i)=>p.l.map(l=>Object.assign(l,{p:i}))),L={};ALL.forEach((l,i)=>{l.i=i;L[l.id]=l});const CASE={land:LAND,y26:Y26},NUM='一二三四五六七';
 // 紀錄只有兩樣：讀過哪幾課、自己寫的講法。只存在這部裝置
 const KEY='xq-1';let S={seen:{},say:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+try{localStorage.removeItem('panwai-gist')}catch(e){} // 舊版的同步權杖，新版不用，不留在瀏覽器
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const TK='panwai-theme',root=document.documentElement,tb=$('#theme');const paint=()=>{const d=root.dataset.theme==='dark';tb.textContent=d?'淺色':'深色';tb.setAttribute('aria-label',d?'改用淺色':'改用深色')};tb.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(TK,root.dataset.theme)}catch(e){}paint()};paint();
 const hb=s=>esc(s).split(/(?<=[，：])/).map(x=>`<span>${x}</span>`).join('');const src=a=>a?.length?`<p class="src">來源：${a.map(k=>`<a href="${esc(SRC[k][1])}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a>`).join('、')}</p>`:'',P=a=>a.map(x=>`<p>${esc(x)}</p>`).join(''),V=['要改','對','對一半'],md=x=>`${+x.slice(5,7)} 月 ${+x.slice(8)} 日`,today=()=>new Date().toLocaleDateString('sv');

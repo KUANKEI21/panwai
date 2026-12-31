@@ -6,7 +6,7 @@ S=A if A and A!='live' else R+'/site'
 if A=='live':
     bad=[]
     for f in sorted(os.listdir(S)):
-        if f=='brief.json':continue
+        if f=='brief.json' or f.startswith('.'):continue
         try:x=urllib.request.urlopen(f'https://kuankei21.github.io/panwai/{f}?t={os.getpid()}',timeout=30).read()
         except Exception as e:x=repr(e).encode()
         if x!=open(S+'/'+f,'rb').read():bad.append(f)
