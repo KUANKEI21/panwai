@@ -1,47 +1,39 @@
 {
- "date": "2027-01-01",
- "sum": "今日最重要的事：聯邦公開市場委員會十二月會議紀錄偏鷹，美債十年利率升至 5.20%，美股年尾下挫；黃金與比特幣逆勢上升。",
+ "date": "2027-01-02",
+ "sum": "美以對伊朗展開新打擊，油價與黃金上升、納指期貨與比特幣下跌，避險情緒主導新年首週末。",
  "secs": [
   {
    "h": "市況",
-   "b": "納指期貨 27,471.00（-1.25%）｜黃金 3,588.90（+1.56%）｜BTC 49,263.59（+2.04%）｜VIX 17.69（+5.17%）｜美債10年利率 5.20%（+2.8481%）\nVIX（衡量市場預期波動的指數，升＝更緊張）與美債10年利率（借錢給美國政府十年的利率，升＝股市壓力大）同步上升，納指期貨受壓；黃金與 BTC 未跟跌，不宜直接套用同一方向做單。"
+   "b": "納指期貨 27493.25（-1.17%）／黃金 3596.7（+1.79%）／BTC 46807.37（-1.08%）／VIX 17.69（+5.17%）／美債 10 年利率 5.2%（+2.44%）\n美股元旦休市，以上為最近報價。美債 10 年利率（借錢予美國政府十年期的利率，升即股市壓力大）升至 5.2%、VIX（恐慌指數）升 5.17%＝市場轉驚；黃金升、納指期貨與 BTC 跌，屬避險（資金撤出風險資產、轉入黃金）排列。"
   },
   {
    "h": "今日數據（JST）",
-   "b": "今日沒有重要數據。"
+   "b": "今日無重要數據。"
   },
   {
    "h": "交易／美股",
-   "b": "• 聯邦公開市場委員會 12 月 8–9 日會議紀錄於 12 月 30 日公布，立場偏鷹；美債利率年內急升，美股年尾受壓。\n↳ 利率高企令納指期貨估值受壓，短線留意 5.20% 一帶的利率變化。\n🔗 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm ｜ https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/\n\n• 美國初次申請失業救濟 188,000 人，低於預期 190,000 人。\n↳ 就業市場仍強，支持利率維持高位，對 MNQ 多頭不利。\n🔗 https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/\n\n• 中國 12 月製造業採購經理指數（PMI，量度工廠景氣，50 以下代表收縮）49.5，連續三個月收縮；非製造業由 49.7 回升至 50.0。\n↳ 需求偏弱容易壓住風險情緒，但今日主線仍是美債利率，不宜單憑此數據定方向。\n🔗 https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html ｜ https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/\n\n• Nvidia 股價錄得 2022 年以來最差年度表現，分析師押注 2027 年反彈。\n↳ 納指權重股，其復甦與否直接影響 MNQ；分析師預期只是觀點，不是證據。\n🔗 https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
+   "b": "• 美國與以色列對伊朗發動新一輪打擊，油價上升、比特幣下跌；另有報道指特朗普預期授權更多打擊。\n↳ 地緣避險升溫，MGC 受支持、MNQ 與 BTC 承壓；假期流動性薄，須防跳空（開盤直接跳價，止蝕未必成交）。\n🔗 https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories ｜ https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/\n• 2026 年回顧：通脹回歸、美債利率飆升，AI 交易失去動能；分析指美聯儲與市場判斷出錯。\n↳ 10 年利率 5.2% 仍壓 MNQ 估值，MGC 在避險與高利率間拉扯。\n🔗 https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/ ｜ https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/\n• 美國首次申領失業救濟人數（每週新失業並申請補助的人數）18.8 萬，低於預期 19 萬。\n↳ 就業仍然緊張，減息預期難以升溫，對利率敏感的 MNQ 偏壓力。\n🔗 https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/\n• 年底稅損沽售（為抵稅而賣出虧損股）壓低部分股票，有分析指 1 月出現折價。\n↳ 屬季節性賣壓，不宜當作大市轉向訊號。\n🔗 https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories"
   },
   {
    "h": "BTC／加密",
-   "b": "• 比特幣年尾升 2.04% 至 49,263.59 美元，力爭收穩 5 萬美元關口；Decrypt 回顧 12 月曾因政府警示與 AI 實驗室含糊披露，一周內跌破 5 萬美元。\n↳ 與納指期貨背馳，短線不宜直接套用 NQ 方向；5 萬美元得失是情緒分界。\n🔗 https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound ｜ https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026\n\n• 以太坊研究員 Justin Drake 呼籲從依賴 BN254 橢圓曲線的隱私協議撤資，指約 5 億美元面臨風險，但未提供可公開驗證的證據。\n↳ 屬單方面警告，未經證實不宜當定論；持相關資產者宜先查項目回應。\n🔗 https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "b": "• BTC 以低於 5 萬美元開局 2027 年，2026 年跌 43.6%（12 月跌 17.2%）；美國現貨比特幣 ETF（追蹤幣價、可在股市買賣的基金）全年淨流出 73 億美元，首度年度淨流出。\n↳ 資金流出與跌價互相強化，反彈須見現貨買盤回流。\n🔗 https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound ｜ https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\n• Relay 因疑似 1,100 萬美元漏洞攻擊暫停服務，稱用戶資金未受風險。\n↳ 新年首宗資安事故，壓抑加密風險偏好。\n🔗 https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "h": "AI",
-   "b": "• 匿名 GitHub 用戶疑似以 Claude 解決一條重要數學難題；MIT 數學家做了八項檢查，六項通過、無一失敗。TechCrunch 亦指 AI 正產出連專家都感陌生的數學。\n↳ Claude 的深度推理能力持續擴張，但尚未完成完整同行評審，不宜把結果當定論。\n🔗 https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude ｜ https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\n\n• 有報告指出 ChatGPT 桌面版在「關閉訓練與分析」時仍上傳本機代碼。\n↳ 處理本機專案前先核對實際上傳設定，不要假設開關已生效。\n🔗 https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\n\n• Grok 5 與 River-1-Base（2.66 萬億參數、開放權重模型）成為今日模型話題。\n↳ 開放大模型選擇增加，自託管與額度彈性值得留意。\n🔗 https://simonwillison.net/2026/Dec/31/grok-5-river-1/ ｜ https://river.ai/river-1-base"
+   "b": "• Hacker News 有帖子指較新 Claude 更願意實作用戶追蹤功能（屬用戶觀察，未經證實）。\n↳ 用 Claude 跑 agent 或寫程式前，先檢查權限與資料外送設定。\n🔗 https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\n• TechCrunch 整理「AI 墳場」，列出 Apple Siri AI 多次延期、OpenAI「super app」推出混亂等未達預期項目。\n↳ 產品交付落差仍大，對 AI 龍頭情緒偏負面。\n🔗 https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n• ITmedia AI+ 指 AI 成本膨脹，提出四條問題作為投資判斷軸。\n↳ agent 反覆試錯最易令成本失控，可對照自身的模型額度與開支。\n🔗 https://www.itmedia.co.jp/business/articles/2701/02/news002.html"
   },
   {
    "h": "日本視角",
-   "b": "• 日圓收在 40 年來最弱的年底水平，美元兌日圓 162.97（+0.33%），但並非主要貨幣中最弱。\n↳ 旅日換匯成本仍高；日圓弱勢亦與美債利率高企一致，明日交易勿忽略這條背景。\n🔗 https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
+   "b": "• Nikkei Asia：索尼、日立等聯手培育日本晶片設計工程師。\n↳ 補強半導體人才，長線關乎 AI 供應鏈與日股情緒。\n🔗 https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers"
   },
   {
    "h": "興趣",
-   "b": "• ［中］小金的日本生活：日本農村買地與建房的實際限制，有錢買地未必能興建。\n↳ 旅日期間若有置地念頭，可先了解當地建築審批與土地用途管制。\n🔗 https://www.youtube.com/watch?v=OmPeY0iSID0\n\n• ［中］大魚聊電動：整理馬斯克停用 Anthropic 後又恢復合作，以及 SEC 文件披露的算力帳本。\n↳ 可從側面留意 AI 算力採購已進入上市公司披露範圍；影片數字宜核對原始文件。\n🔗 https://www.youtube.com/watch?v=UNW5WjBj8qY"
+   "b": "• [中] Tesla 首度公開 Optimus Gen 3 實戰影片，踢球 4 比 1 並保留失敗鏡頭，馬斯克稱全程無遙控。\n🔗 https://www.youtube.com/watch?v=mZKI2FKrfP4\n• [中] 日本人過年為何一邊人山人海、一邊像空城；赴日旅行可作參考。\n🔗 https://www.youtube.com/watch?v=sUkX5Gl-uvs"
   },
   {
    "h": "今日值得睇",
-   "b": "• InvestingLive 年終回顧：2026 年通脹回歸、美債利率飆升、AI 行情失速，能把今日盤面放回全年脈絡。\n🔗 https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
-  },
-  {
-   "h": "概念",
-   "b": "：利率上升壓低股票估值（同一筆未來利潤折算到今天變得不值那麼多）——對應今日聯邦公開市場委員會紀錄偏鷹、美債十年利率 5.20%、納指期貨跌 1.25%。"
-  },
-  {
-   "h": "比喻失效處",
-   "b": "：股價不只看利率，企業盈利若同步改善仍可上漲；止蝕盤亦非必然連環觸發。"
+   "b": "• Decrypt 長文拆解 12 月政府警告與 AI 實驗室披露如何把 BTC 壓穿 5 萬美元，補足「為何下跌」而非只報價。\n🔗 https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
   }
  ],
- "concept": "年尾，央行官員把國債利率再抬高一格。做市商隨即改了報價牌：既然把錢借給政府就能穩妥收息，要他買下一家公司三年後才兌現的利潤，今天肯出的價錢自然更低。掛在高位的止蝕盤接著被觸發，年初追價的散戶一批批被掃出場，指數便一級一級往下退。沒有人宣布暴跌，只是每一筆未來的錢，都忽然便宜了一點。"
+ "concept": "從前有位做市商，在納指期貨與比特幣的報價單前掛著買價。某日港口傳來炮聲，他先將買價一格格下調；追價散戶急著平倉，買盤越見稀薄。同一時刻，金舖櫃台前排起長隊，許多人願意加價買一片不生息、也不跟著炮聲起落的小金片。公司盈利未變，只是人人都想先把錢挪到最不容易受驚的地方。\n概念：避險資金流入黃金——地緣衝突升溫時，資金撤出股票與加密等風險資產、轉入黃金，對應今日美以打擊伊朗後黃金升 1.79%、BTC 跌 1.08%。\n失效之處：金價同時受美債利率制衡，若利率續升，避險買盤未必抵得住壓力。"
 }
