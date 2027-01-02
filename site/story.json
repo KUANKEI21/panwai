@@ -1,6 +1,144 @@
 {
  "posts": [
   {
+   "q": "聯儲局只加半厘，房貸為何加逾一厘？",
+   "news": "美國時間 12 月 31 日，美國 10 年利率升穿 5.2 厘；2026 年房貸利率升了超過 1 厘。",
+   "story": [
+    "阿明開麵包店。他想借一筆長錢，買個新焗爐。管錢的大會先後兩次加價，每次只加一點。阿明心想，還好。",
+    "可是錢莊給他的長期利息，升得比大會加的多。阿明問為什麼。掌櫃說：「我們不只看大會做了什麼，還要估它下一步做什麼。」",
+    "後來大會公開了開會筆記。原來很多人覺得，之後還要再加。再過一天，燈油突然貴了，錢莊的利息牌又掛高了。",
+    "阿明摸着舊焗爐想：大會還沒有再動手，我怎麼已經要多付錢？"
+   ],
+   "ask": "你看利息，只看今天加了多少，還是也看大家估以後加多少？",
+   "events": [
+    {
+     "when": "9 月",
+     "text": "聯儲局三年多來第一次加息。目的是壓住物價。"
+    },
+    {
+     "when": "12 月 9 日",
+     "text": "聯儲局完成 12 月的會議，再加息。9 月和 12 月合共加了半厘。"
+    },
+    {
+     "when": "12 月 30 日",
+     "text": "美國時間公布 12 月會議紀錄。差不多所有官員認為，2027 年還要再加。"
+    },
+    {
+     "when": "12 月 31 日",
+     "text": "美國時間，10 年利率升穿 5.2 厘。同一天，油價大升。"
+    }
+   ],
+   "sure": [],
+   "guess": [
+    {
+     "text": "財經網站 investinglive 認為，債券市場不只回應聯儲局 2026 年做了什麼，還越來越多地估它 2027 年可能要做什麼。"
+    },
+    {
+     "text": "investinglive 對 12 月 31 日利息上升，舉了幾個原因。會議紀錄令人覺得還會加息。市場怕美國再向伊朗動武，油價急升，令人更怕通脹。就業仍然穩，聯儲局有空間收緊。"
+    },
+    {
+     "text": "它又認為，年尾買賣的人少，很可能把升幅放大了。債市那天還提早在美國東部時間下午 2 點收市。"
+    }
+   ],
+   "links": [
+    {
+     "to": "美股",
+     "text": "標普 500 由 12 月 28 日到 31 日，四個交易日都跌，31 日跌 0.9%。會議紀錄 30 日才公布，之前已經在跌。到 31 日收市，還未反彈。"
+    },
+    {
+     "to": "美股全年",
+     "text": "年尾雖然跌，標普 500 在 2026 年仍然升了 6.14%。"
+    },
+    {
+     "to": "亞洲股市",
+     "text": "12 月 31 日，台灣股市跌，香港股市升，走法不一樣。亞洲收市比美國早一日，這未算是對美股當天的反應。"
+    },
+    {
+     "to": "油和銅",
+     "text": "12 月 31 日，紐約期油升 5.9%。同日銅價也受消息推動：美國公布向精煉銅進口收 15% 關稅，1 月 1 日生效。"
+    }
+   ],
+   "next": "1 月 26 至 27 日聯儲局開會。到時看它是不是真的再加息。",
+   "lesson": "fed",
+   "why": "這一堂講聯儲局沒有直接定你的房貸，房貸為什麼仍然會變貴。",
+   "thread": {
+    "id": "2026-12-30-us-10y-yield",
+    "name": "美國長期利息重上 5 厘",
+    "find": "US 10-year Treasury yield above 5% Fed minutes inflation stocks"
+   },
+   "prev": {
+    "date": "2026-12-31",
+    "q": "聯儲局說還要加，長期利息為何不動？",
+    "next": "先看美國時間 12 月 31 日，也就是美股今年最後一個交易日。之後看 1 月 26 至 27 日聯儲局開會，是不是真的再加息。"
+   },
+   "src": [
+    [
+     "investingLive",
+     "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+    ],
+    [
+     "investingLive",
+     "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/"
+    ],
+    [
+     "abcnews4.com",
+     "https://abcnews4.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+    ],
+    [
+     "m.economictimes.com",
+     "https://m.economictimes.com/markets/us-stocks/wall-street-guide/fed-minutes-point-to-more-rate-hikes-as-inflation-refuses-to-cool/articleshow/137181594.cms"
+    ],
+    [
+     "Yahoo 財經",
+     "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html?fr=sycsrp_catchall"
+    ],
+    [
+     "Yahoo 行情",
+     "https://finance.yahoo.com/markets/"
+    ]
+   ],
+   "date": "2027-01-02",
+   "at": "13:04",
+   "market": [
+    {
+     "n": "納指 100",
+     "v": "27,264.4",
+     "c": "跌 1.1%",
+     "d": "2026-12-31",
+     "u": -1
+    },
+    {
+     "n": "標普 500",
+     "v": "7,265.6",
+     "c": "跌 0.9%",
+     "d": "2026-12-31",
+     "u": -1
+    },
+    {
+     "n": "VIX 恐慌指數",
+     "v": "17.69",
+     "c": "升 5.2%",
+     "d": "2026-12-31",
+     "u": 1
+    },
+    {
+     "n": "美國 10 年利率",
+     "v": "5.21%",
+     "c": "變幅未對上",
+     "d": "2026-12-31",
+     "u": 0
+    },
+    {
+     "n": "比特幣",
+     "v": "47,320",
+     "c": "跌 4.0%",
+     "d": "2027-01-01",
+     "u": -1
+    }
+   ],
+   "miss": []
+  },
+  {
    "q": "加拿大車加稅到35%，整架車都收？",
    "news": "美國時間 12 月 31 日，特朗普簽公告，要把加拿大客車和主要汽車零件的關稅由 25% 加到 35%。",
    "story": [
