@@ -18,6 +18,7 @@ liq:['PYMNTS，2025 年 10 月清算','https://www.pymnts.com/cryptocurrency/202
 nbs98:['國家統計局年鑑，1998 至 2009 年售價','https://www.stats.gov.cn/sj/ndsj/2010/html/F0538C.HTM'],nbs21:['國家統計局，2021 年房地產銷售','https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202201/t20220117_1826440.html'],
 wb:['世界銀行，中國經濟增長','https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CN'],wbx:['世界銀行，中國出口佔經濟比重','https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CN'],
 imf:['國際貨幣基金組織工作論文 13/243','https://www.imf.org/external/pubs/ft/wp/2013/wp13243.pdf'],rba:['澳洲儲備銀行，2021 年 11 月','https://www.rba.gov.au/publications/smp/2021/nov/box-a-stress-in-the-chinese-property-development-sector.html'],
+hd1:['觀點網，恒大地產宣告破產','https://www.guandian.hk/article/20270101/10111052.html'],hd2:['聯合新聞網，2027 年 1 月 2 日','https://udn.com/news/story/7333/9975844'],
 eg:['英文虎報，恒大時間線','https://www.thestandard.com.hk/finance/article/309858/From-default-to-delisting-of-Evergrande-worlds-most-indebted-developer'],
 l25:['財聯社，2025 年賣地收入','https://www.cls.cn/detail/2277126'],l26:['財聯社，2026 年 1 至 11 月','https://www.cls.cn/detail/2566082'],
 swap:['財聯社，2024 年置換債務安排','https://www.cls.cn/detail/1853120'],debt:['第一財經，2025 年末政府債務','https://www.yicai.com/news/103073482.html'],def:['財聯社，2026 年赤字安排','https://www.cls.cn/detail/2303328'],
